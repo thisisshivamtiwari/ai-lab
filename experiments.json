@@ -1,5 +1,27 @@
 [
  {
+  "id": "2026-12-06-prismguard-signals",
+  "date": "2026-12-06",
+  "slug": "prismguard-signals",
+  "launch": {
+   "what": "PrismGuard: Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents (arXiv 2612.06137, 3 Dec 2026)",
+   "official": "https://arxiv.org/abs/2612.06137",
+   "second": "https://huggingface.co/papers/2612.06137"
+  },
+  "skills": [
+   "agent guardrails",
+   "tool-call safety",
+   "evals",
+   "Claude Code headless"
+  ],
+  "media": [
+   "media/guards.png"
+  ],
+  "status": "shipped",
+  "posted": {},
+  "notes": "re-creation of the idea with claude -p (Sonnet 5.5): verdict guard vs 7 typed signals + rules on 24 invented traces, 2 runs; no code released by the authors"
+ },
+ {
   "id": "2026-11-25-ocria-nano-numbers",
   "date": "2026-11-25",
   "slug": "ocria-nano-numbers",
@@ -20,7 +42,10 @@
    "media/sample-fax-invoice.png"
   ],
   "status": "shipped",
-  "posted": {}
+  "posted": {
+   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tested-a-tiny-free-text-reader-share-7531620386661158912-t84y/",
+   "linkedinFirstComment": "2026-11-26T17:21"
+  }
  },
  {
   "id": "2026-11-23-local-decision-model",
