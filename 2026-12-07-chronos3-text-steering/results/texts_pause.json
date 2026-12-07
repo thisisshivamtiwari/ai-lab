@@ -1,0 +1,215 @@
+{
+ "freq": "D",
+ "prediction_length": 14,
+ "text_version": 1,
+ "items": {
+  "gym-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 64% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      22.68
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "gym-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 64% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      17.68
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "gym-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 65% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      18.3
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "clinic-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 51% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      17.25
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "clinic-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 59% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      3.610000000000001
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "clinic-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 55% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      8.35
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "hotel-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 65% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      23.299999999999997
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "hotel-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 67% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      19.479999999999997
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "hotel-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a temporary negative level shift, occurring at 2 steps into the forecast window, returning to the previous baseline 7 steps into the forecast window, with a height about 64% of its recent level.",
+     "type": "level_shift",
+     "variate": "target",
+     "episodes": [
+      [
+       2,
+       6
+      ]
+     ],
+     "period_steps": null,
+     "lows": [],
+     "value_hints": [
+      21.880000000000003
+     ],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  }
+ },
+ "failures": {}
+}

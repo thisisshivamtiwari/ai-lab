@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-07-chronos3-text-steering",
+  "date": "2026-12-07",
+  "slug": "chronos3-text-steering",
+  "launch": {
+   "name": "Amazon Chronos-3 (text-steered time-series forecasting)",
+   "official": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "second": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+  },
+  "skills": [
+   "time-series forecasting",
+   "LLM-in-the-loop pipelines",
+   "marketing reporting (leads, campaign changes)",
+   "LLM evaluation"
+  ],
+  "media": "2026-12-07-chronos3-text-steering/media/steering.png",
+  "status": "shipped",
+  "posted": {}
+ },
+ {
   "id": "2026-12-06-prismguard-signals",
   "date": "2026-12-06",
   "slug": "prismguard-signals",

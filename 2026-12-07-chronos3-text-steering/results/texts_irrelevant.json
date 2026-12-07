@@ -1,0 +1,56 @@
+{
+ "freq": "D",
+ "prediction_length": 14,
+ "text_version": 1,
+ "items": {
+  "gym-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "gym-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "gym-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "clinic-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "clinic-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "clinic-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "hotel-s1": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": [
+    {
+     "sentence": "a regular cycle, repeating every 7 steps.",
+     "type": "seasonality",
+     "variate": "target",
+     "episodes": [],
+     "period_steps": 7,
+     "lows": [],
+     "value_hints": [],
+     "floor": null,
+     "ceiling": null
+    }
+   ]
+  },
+  "hotel-s2": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  },
+  "hotel-s3": {
+   "cutoff": "2026-12-07T00:00:00",
+   "statements": []
+  }
+ },
+ "failures": {}
+}

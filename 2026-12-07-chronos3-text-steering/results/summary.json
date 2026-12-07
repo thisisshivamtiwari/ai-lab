@@ -1,0 +1,674 @@
+{
+ "summary": [
+  {
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 3.9,
+   "mae_affected": 3.9,
+   "mape_affected": 10.9,
+   "cover80_affected": 84.9
+  },
+  {
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 4.0,
+   "mae_affected": 4.0,
+   "mape_affected": 12.0,
+   "cover80_affected": 87.3
+  },
+  {
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 11.5,
+   "mae_affected": 24.8,
+   "mape_affected": 190.4,
+   "cover80_affected": 0.0
+  },
+  {
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 4.3,
+   "mae_affected": 4.6,
+   "mape_affected": 41.9,
+   "cover80_affected": 100.0
+  },
+  {
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 9.5,
+   "mae_affected": 29.7,
+   "mape_affected": 43.6,
+   "cover80_affected": 3.7
+  },
+  {
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 8.0,
+   "mae_affected": 22.0,
+   "mape_affected": 31.4,
+   "cover80_affected": 18.5
+  }
+ ],
+ "per_item": [
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 11.36,
+   "mae_affected": 22.0,
+   "mape_affected": 152.31,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 4.79,
+   "mae_affected": 4.6,
+   "mape_affected": 30.88,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 11.79,
+   "mae_affected": 35.67,
+   "mape_affected": 50.49,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 9.93,
+   "mae_affected": 27.0,
+   "mape_affected": 37.81,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 5.07,
+   "mae_affected": 5.07,
+   "mape_affected": 13.46,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "gym-s1",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 4.86,
+   "mae_affected": 4.86,
+   "mape_affected": 12.77,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 11.64,
+   "mae_affected": 22.6,
+   "mape_affected": 173.7,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 5.07,
+   "mae_affected": 4.0,
+   "mape_affected": 30.85,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 11.57,
+   "mae_affected": 35.0,
+   "mape_affected": 50.07,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 9.36,
+   "mae_affected": 24.0,
+   "mape_affected": 33.72,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 4.93,
+   "mae_affected": 4.93,
+   "mape_affected": 13.47,
+   "cover80_affected": 64.29
+  },
+  {
+   "item": "gym-s2",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 5.0,
+   "mae_affected": 5.0,
+   "mape_affected": 13.66,
+   "cover80_affected": 71.43
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 10.79,
+   "mae_affected": 22.6,
+   "mape_affected": 175.95,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 4.79,
+   "mae_affected": 5.8,
+   "mape_affected": 44.3,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 9.57,
+   "mae_affected": 30.33,
+   "mape_affected": 46.59,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 8.14,
+   "mae_affected": 23.67,
+   "mape_affected": 35.43,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 3.71,
+   "mae_affected": 3.71,
+   "mape_affected": 9.95,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "gym-s3",
+   "business": "gym",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 3.86,
+   "mae_affected": 3.86,
+   "mape_affected": 10.41,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 5.57,
+   "mae_affected": 11.8,
+   "mape_affected": 243.57,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 2.71,
+   "mae_affected": 3.6,
+   "mape_affected": 70.95,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 3.5,
+   "mae_affected": 9.0,
+   "mape_affected": 26.87,
+   "cover80_affected": 33.33
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 3.64,
+   "mae_affected": 8.33,
+   "mape_affected": 47.76,
+   "cover80_affected": 33.33
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 1.79,
+   "mae_affected": 1.79,
+   "mape_affected": 14.57,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "clinic-s1",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 2.07,
+   "mae_affected": 2.07,
+   "mape_affected": 18.15,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 4.86,
+   "mae_affected": 10.2,
+   "mape_affected": 162.5,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 2.43,
+   "mae_affected": 2.0,
+   "mape_affected": 47.5,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 3.64,
+   "mae_affected": 10.0,
+   "mape_affected": 45.3,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 2.79,
+   "mae_affected": 3.67,
+   "mape_affected": 11.83,
+   "cover80_affected": 66.67
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 1.64,
+   "mae_affected": 1.64,
+   "mape_affected": 7.47,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "clinic-s2",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 2.36,
+   "mae_affected": 2.36,
+   "mape_affected": 12.23,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 5.5,
+   "mae_affected": 12.0,
+   "mape_affected": 217.11,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 2.43,
+   "mae_affected": 3.0,
+   "mape_affected": 67.5,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 4.21,
+   "mae_affected": 11.0,
+   "mape_affected": 44.75,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 3.71,
+   "mae_affected": 6.33,
+   "mape_affected": 19.35,
+   "cover80_affected": 66.67
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 1.93,
+   "mae_affected": 1.93,
+   "mape_affected": 11.23,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "clinic-s3",
+   "business": "clinic",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 2.07,
+   "mae_affected": 2.07,
+   "mape_affected": 12.05,
+   "cover80_affected": 92.86
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 18.21,
+   "mae_affected": 41.8,
+   "mape_affected": 203.32,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 6.0,
+   "mae_affected": 8.2,
+   "mape_affected": 38.92,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 12.93,
+   "mae_affected": 40.0,
+   "mape_affected": 39.51,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 11.0,
+   "mae_affected": 30.33,
+   "mape_affected": 29.86,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 6.14,
+   "mae_affected": 6.14,
+   "mape_affected": 10.38,
+   "cover80_affected": 78.57
+  },
+  {
+   "item": "hotel-s1",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 6.07,
+   "mae_affected": 6.07,
+   "mape_affected": 10.26,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 17.64,
+   "mae_affected": 40.2,
+   "mape_affected": 195.54,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 5.36,
+   "mae_affected": 5.4,
+   "mape_affected": 24.0,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 13.93,
+   "mae_affected": 48.0,
+   "mape_affected": 43.97,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 11.86,
+   "mae_affected": 37.33,
+   "mape_affected": 33.49,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 5.07,
+   "mae_affected": 5.07,
+   "mape_affected": 9.45,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "hotel-s2",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 5.36,
+   "mae_affected": 5.36,
+   "mape_affected": 9.99,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "no text",
+   "mae_window": 17.64,
+   "mae_affected": 39.6,
+   "mape_affected": 189.47,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "pause",
+   "condition": "with text",
+   "mae_window": 5.43,
+   "mae_affected": 4.8,
+   "mape_affected": 22.38,
+   "cover80_affected": 100.0
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "no text",
+   "mae_window": 14.64,
+   "mae_affected": 48.67,
+   "mape_affected": 44.61,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "promo",
+   "condition": "with text",
+   "mae_window": 11.79,
+   "mae_affected": 37.0,
+   "mape_affected": 33.21,
+   "cover80_affected": 0.0
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "no text",
+   "mae_window": 4.79,
+   "mae_affected": 4.79,
+   "mape_affected": 8.23,
+   "cover80_affected": 85.71
+  },
+  {
+   "item": "hotel-s3",
+   "business": "hotel",
+   "scenario": "irrelevant",
+   "condition": "with text",
+   "mae_window": 4.79,
+   "mae_affected": 4.79,
+   "mape_affected": 8.26,
+   "cover80_affected": 92.86
+  }
+ ],
+ "irrelevant_move_mean": 0.579,
+ "irrelevant_move_max": 2.0,
+ "translations": {
+  "pause": {
+   "items": 9,
+   "failures": {},
+   "statements_per_item": {
+    "gym-s1": 1,
+    "gym-s2": 1,
+    "gym-s3": 1,
+    "clinic-s1": 1,
+    "clinic-s2": 1,
+    "clinic-s3": 1,
+    "hotel-s1": 1,
+    "hotel-s2": 1,
+    "hotel-s3": 1
+   },
+   "types": [
+    "level_shift"
+   ],
+   "episodes": [
+    [
+     [
+      2,
+      6
+     ]
+    ]
+   ]
+  },
+  "promo": {
+   "items": 9,
+   "failures": {},
+   "statements_per_item": {
+    "gym-s1": 1,
+    "gym-s2": 1,
+    "gym-s3": 2,
+    "clinic-s1": 1,
+    "clinic-s2": 1,
+    "clinic-s3": 1,
+    "hotel-s1": 1,
+    "hotel-s2": 1,
+    "hotel-s3": 1
+   },
+   "types": [
+    "level_shift",
+    "seasonality"
+   ],
+   "episodes": [
+    [],
+    [
+     [
+      4,
+      6
+     ]
+    ]
+   ]
+  },
+  "irrelevant": {
+   "items": 9,
+   "failures": {},
+   "statements_per_item": {
+    "gym-s1": 0,
+    "gym-s2": 0,
+    "gym-s3": 0,
+    "clinic-s1": 0,
+    "clinic-s2": 0,
+    "clinic-s3": 0,
+    "hotel-s1": 1,
+    "hotel-s2": 0,
+    "hotel-s3": 0
+   },
+   "types": [
+    "seasonality"
+   ],
+   "episodes": [
+    []
+   ]
+  }
+ },
+ "calls": 27
+}
