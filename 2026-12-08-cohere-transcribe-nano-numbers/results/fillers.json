@@ -1,0 +1,65 @@
+[
+ {
+  "no": 0,
+  "voice": "Daniel",
+  "text": "Um, the, the invoice total is, uh, £1,249.50 including VAT.",
+  "verbatim": "Um, the, the invoice total is, uh, £1,249.50 including VAT.",
+  "clean": "The invoice total is, £1,249.50 including VAT."
+ },
+ {
+  "no": 0,
+  "voice": "Samantha",
+  "text": "Um, the, the invoice total is, uh, £1,249.50 including VAT.",
+  "verbatim": "Um, the, the invoice total is, uh, 1249.50 British pounds, including that.",
+  "clean": "The invoice total is, 1249.50 British pounds, including that."
+ },
+ {
+  "no": 0,
+  "voice": "Karen",
+  "text": "Um, the, the invoice total is, uh, £1,249.50 including VAT.",
+  "verbatim": "Um, the, the invoice total is, uh, £1,249.50 including VAT.",
+  "clean": "The invoice total is, £1,249.50 including VAT."
+ },
+ {
+  "no": 1,
+  "voice": "Daniel",
+  "text": "So, er, your booking reference is, um, QX7-42B, I think, QX7-42B.",
+  "verbatim": "So, uh, your booking reference is, um, QX7-42B, I think. QX7-42B.",
+  "clean": "So, your booking reference is, QX7-42B, I think. QX7-42B."
+ },
+ {
+  "no": 1,
+  "voice": "Samantha",
+  "text": "So, er, your booking reference is, um, QX7-42B, I think, QX7-42B.",
+  "verbatim": "So, er, your booking references, um, QX7 negative 42B, I think, QX7 negative 42B.",
+  "clean": "So, your booking references, QX7 negative 42B, I think, QX7 negative 42B."
+ },
+ {
+  "no": 1,
+  "voice": "Karen",
+  "text": "So, er, your booking reference is, um, QX7-42B, I think, QX7-42B.",
+  "verbatim": "So, uh, your booking references, um, QX7-42B, I think, QX7-42B.",
+  "clean": "So, your booking references, QX7-42B, I think, QX7-42B."
+ },
+ {
+  "no": 2,
+  "voice": "Daniel",
+  "text": "The fee rose from, uh, from £45 to, let me see, £60.",
+  "verbatim": "The fee rose from, uh, from 45 pounds to, uh, let me see, 60 pounds.",
+  "clean": "The fee rose from 45 pounds to, let me see, 60 pounds."
+ },
+ {
+  "no": 2,
+  "voice": "Samantha",
+  "text": "The fee rose from, uh, from £45 to, let me see, £60.",
+  "verbatim": "The Feroes from, ah, from 45 British pounds to, let me see, 60 British pounds.",
+  "clean": "The Feroes from 45 British pounds to, let me see, 60 British pounds."
+ },
+ {
+  "no": 2,
+  "voice": "Karen",
+  "text": "The fee rose from, uh, from £45 to, let me see, £60.",
+  "verbatim": "The fee rose from, uh, from 45 pounds to, let me see, 60 pounds.",
+  "clean": "The fee rose from 45 pounds to, let me see, 60 pounds."
+ }
+]

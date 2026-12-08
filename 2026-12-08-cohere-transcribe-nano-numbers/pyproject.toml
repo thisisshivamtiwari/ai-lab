@@ -1,0 +1,18 @@
+[project]
+name = "cohere-transcribe-nano-numbers"
+version = "0.1.0"
+description = "Does Cohere Transcribe 2 Nano (450M, 7 Dec 2026) write prices, dates, times and codes the way a person would? Verbatim vs clean mode, same 216 clips as the 19 Nov test."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "transformers[torch,audio] @ https://github.com/huggingface/transformers/archive/4dd334ed329f.zip",
+    "torch==2.15.0",
+    "accelerate==1.16.0",
+    "librosa==0.11.0",
+    "numpy==2.4.6",
+    "soundfile==0.13.1",
+    "whisper-normalizer==0.1.12",
+    "matplotlib==3.10.7",
+]
+
+[tool.uv]
+package = false

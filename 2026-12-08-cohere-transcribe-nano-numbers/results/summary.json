@@ -1,0 +1,529 @@
+{
+ "setup": "the 19 Nov clips: 36 sentences x 3 macOS say voices (Daniel en_GB, Samantha en_US, Karen en_AU) = 108 clips, each clean and with white noise at 5 dB SNR; Cohere Transcribe 2 Nano via transformers main (4dd334ed329f) / torch 2.15.0, fp32, greedy, language=en, one run per mode; Rumble and Whisper rows copied from the 19 Nov summary (same clips, same scorer); one MacBook (Apple silicon, 8 GB)",
+ "written": {
+  "nano-verbatim": {
+   "clean": {
+    "passed": 100,
+    "n": 108
+   },
+   "noisy": {
+    "passed": 95,
+    "n": 108
+   }
+  },
+  "nano-clean": {
+   "clean": {
+    "passed": 100,
+    "n": 108
+   },
+   "noisy": {
+    "passed": 95,
+    "n": 108
+   }
+  },
+  "rumble-digits-on": {
+   "clean": {
+    "passed": 96,
+    "n": 108
+   },
+   "noisy": {
+    "passed": 93,
+    "n": 108
+   }
+  },
+  "whisper-turbo": {
+   "clean": {
+    "passed": 102,
+    "n": 108
+   },
+   "noisy": {
+    "passed": 88,
+    "n": 108
+   }
+  }
+ },
+ "written_without_unspoken": {
+  "nano-verbatim": {
+   "clean": {
+    "passed": 97,
+    "n": 102
+   },
+   "noisy": {
+    "passed": 94,
+    "n": 102
+   }
+  },
+  "nano-clean": {
+   "clean": {
+    "passed": 97,
+    "n": 102
+   },
+   "noisy": {
+    "passed": 94,
+    "n": 102
+   }
+  },
+  "rumble-digits-on": {
+   "clean": {
+    "passed": 96,
+    "n": 102
+   },
+   "noisy": {
+    "passed": 93,
+    "n": 102
+   }
+  },
+  "whisper-turbo": {
+   "clean": {
+    "passed": 100,
+    "n": 102
+   },
+   "noisy": {
+    "passed": 88,
+    "n": 102
+   }
+  }
+ },
+ "seconds_per_clip": {
+  "nano-verbatim": 0.66,
+  "nano-clean": 0.41
+ },
+ "device": "mps",
+ "mode_differences": {
+  "n": 0,
+  "of": 216,
+  "clips": []
+ },
+ "written_failures": [
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "The deadline is 3 March 2027.",
+   "heard": "The deadline is the third of March, 2027.",
+   "missed_written": [
+    "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of three, one.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "The invoice total is £1,249.50 including VAT.",
+   "heard": "The invoice total is 1249.50 British pounds, including that.",
+   "missed_written": [
+    "£1,249.50",
+    "VAT"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "The fee rose from £45 to £60.",
+   "heard": "The fee rose from 45 British pounds to 60 British pounds.",
+   "missed_written": [
+    "£45",
+    "£60"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is QX7 negative 42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Karen",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took two H 15 meters.",
+   "missed_written": [
+    "2h"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Karen",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of three, one.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "The deadline is 3 March 2027.",
+   "heard": "The deadline is the third of March, 2027.",
+   "missed_written": [
+    "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "Read chapters 3-7 first.",
+   "heard": "Read chapter 37 first.",
+   "missed_written": [
+    "3-7"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "The invoice total is £1,249.50 including VAT.",
+   "heard": "The invoice total is 1249.50 British pounds including VAT.",
+   "missed_written": [
+    "£1,249.50"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "The fee rose from £45 to £60.",
+   "heard": "The fee rose from 45 British pounds to 60 British pounds.",
+   "missed_written": [
+    "£45",
+    "£60"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Call back at 18:00 UK time.",
+   "heard": "Call back at 1800 hours you take time.",
+   "missed_written": [
+    "UK"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is QX7 negative 42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Read chapters 3-7 first.",
+   "heard": "Read chapter 37 first.",
+   "missed_written": [
+    "3-7"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is PX7-42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Flight BA2490 departs from gate 23.",
+   "heard": "Flight B 80490 departs from Bate 23.",
+   "missed_written": [
+    "BA2490",
+    "gate 23"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "The API returns JSON over HTTPS.",
+   "heard": "The APR returns JSOLM over HTTPS.",
+   "missed_written": [
+    "API",
+    "JSON"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "The deadline is 3 March 2027.",
+   "heard": "The deadline is the third of March, 2027.",
+   "missed_written": [
+    "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of three, one.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "The invoice total is £1,249.50 including VAT.",
+   "heard": "The invoice total is 1249.50 British pounds, including that.",
+   "missed_written": [
+    "£1,249.50",
+    "VAT"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "The fee rose from £45 to £60.",
+   "heard": "The fee rose from 45 British pounds to 60 British pounds.",
+   "missed_written": [
+    "£45",
+    "£60"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Samantha",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is QX7 negative 42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Karen",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took two H 15 meters.",
+   "missed_written": [
+    "2h"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Karen",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of three, one.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "The deadline is 3 March 2027.",
+   "heard": "The deadline is the third of March, 2027.",
+   "missed_written": [
+    "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "Read chapters 3-7 first.",
+   "heard": "Read chapter 37 first.",
+   "missed_written": [
+    "3-7"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "The invoice total is £1,249.50 including VAT.",
+   "heard": "The invoice total is 1249.50 British pounds including VAT.",
+   "missed_written": [
+    "£1,249.50"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "The fee rose from £45 to £60.",
+   "heard": "The fee rose from 45 British pounds to 60 British pounds.",
+   "missed_written": [
+    "£45",
+    "£60"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Call back at 18:00 UK time.",
+   "heard": "Call back at 1800 hours you take time.",
+   "missed_written": [
+    "UK"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is QX7 negative 42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Read chapters 3-7 first.",
+   "heard": "Read chapter 37 first.",
+   "missed_written": [
+    "3-7"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Use a ratio of 3:1.",
+   "heard": "Use a ratio of 3, 1.",
+   "missed_written": [
+    "3 to 1"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Your booking reference is QX7-42B.",
+   "heard": "Your booking reference is PX7-42B.",
+   "missed_written": [
+    "QX7-42B"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "Flight BA2490 departs from gate 23.",
+   "heard": "Flight B 80490 departs from Bate 23.",
+   "missed_written": [
+    "BA2490",
+    "gate 23"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "The API returns JSON over HTTPS.",
+   "heard": "The APR returns JSOLM over HTTPS.",
+   "missed_written": [
+    "API",
+    "JSON"
+   ]
+  }
+ ]
+}

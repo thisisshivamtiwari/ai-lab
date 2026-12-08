@@ -20,6 +20,8 @@ irrelevant note ("the office is being repainted") leave the forecast alone?
 The package only ships a translator for Amazon Bedrock (AWS credentials), which we don't have. `Translator` is an
 abstract class with one method, so `common.py` implements it with Claude Code (`claude -p`, Claude Sonnet 5.5): the
 tool's JSON schema goes into the prompt and the reply is parsed as JSON.
+That `Translator._complete` contract is undocumented upstream; the docs PR from this experiment is
+[amazon-science/chronos-forecasting#560](https://github.com/amazon-science/chronos-forecasting/pull/560).
 
 ## What we did
 

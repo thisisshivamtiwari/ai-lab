@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-12-08-cohere-transcribe-nano-numbers",
+  "date": "2026-12-08",
+  "slug": "cohere-transcribe-nano-numbers",
+  "launch": {
+   "name": "Cohere Transcribe 2 Nano (450M open speech-to-text, verbatim/clean modes)",
+   "official": "https://cohere.com/blog/transcribe-2",
+   "second": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  "skills": [
+   "speech recognition (ASR) evaluation",
+   "text normalisation",
+   "LLM evaluation",
+   "synthetic test data"
+  ],
+  "media": "2026-12-08-cohere-transcribe-nano-numbers/media/written.png",
+  "status": "shipped",
+  "posted": {},
+  "notes": "same 216 clips and scorer as 2026-11-19-asr-number-writing; both modes identical on number clips; 9-clip filler side check"
+ },
+ {
   "id": "2026-12-07-chronos3-text-steering",
   "date": "2026-12-07",
   "slug": "chronos3-text-steering",
@@ -16,7 +36,10 @@
   ],
   "media": "2026-12-07-chronos3-text-steering/media/steering.png",
   "status": "shipped",
-  "posted": {}
+  "posted": {
+   "linkedinScheduled": "2026-12-08T12:00",
+   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tried-something-ive-wanted-share-7535952571614580736-s_dl/"
+  }
  },
  {
   "id": "2026-12-06-prismguard-signals",
@@ -37,7 +60,9 @@
    "media/guards.png"
   ],
   "status": "shipped",
-  "posted": {},
+  "posted": {
+   "linkedinHeld": "2026-12-08 reader gate failed twice; drafts in CVMaker/linkedin/content/briefs/2026-12-08-1200.*"
+  },
   "notes": "re-creation of the idea with claude -p (Sonnet 5.5): verdict guard vs 7 typed signals + rules on 24 invented traces, 2 runs; no code released by the authors"
  },
  {
