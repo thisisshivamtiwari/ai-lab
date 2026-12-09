@@ -84,3 +84,9 @@ enquiries, series means 19-57.)
 - Claude Code's `-p` mode has no caller-defined tools, so the translator asks for the tool input as raw JSON; one
   reply in 27 needed no retry, but a stricter model might need the `max_attempts` loop.
 - The text-guided path disables cross-series sharing (per the package docs), which this test didn't measure.
+
+## Follow-up
+
+- 8 Dec: [demand-lakehouse](https://github.com/thisisshivamtiwari/demand-lakehouse) (commit f98c02f) took the first
+  limit above as its design rule: plan items with a size become Chronos-3 text statements built without an LLM
+  translator, and items with no size are reported as unsized and left out instead of getting an invented height.

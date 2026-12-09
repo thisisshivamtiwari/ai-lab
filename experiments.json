@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-12-09-bystander-turn-one",
+  "date": "2026-12-09",
+  "slug": "bystander-turn-one",
+  "launch": {
+   "name": "Anthropic 'The political economy of multi-agent governance' + open harness anthropics/multi-agent-political-economy",
+   "official": "https://www.anthropic.com/research/multi-agent-governance",
+   "second": "https://letsdatascience.com/news/anthropic-tests-political-economy-fixes-for-multi-agent-fail-019ed20b"
+  },
+  "skills": [
+   "multi-agent systems (coordination, claims, tie-breaks)",
+   "agent evaluation",
+   "LLM evaluation",
+   "Claude Code headless (claude -p) as a model adapter"
+  ],
+  "media": "2026-12-09-bystander-turn-one/media/turn1.png",
+  "status": "shipped",
+  "posted": {},
+  "notes": "first look-in only, 32 Sonnet 5.5 calls via claude -p; harness commit 29170f7 unchanged"
+ },
+ {
   "id": "2026-12-08-cohere-transcribe-nano-numbers",
   "date": "2026-12-08",
   "slug": "cohere-transcribe-nano-numbers",
