@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-10-indic-token-tax",
+  "date": "2026-12-10",
+  "slug": "indic-token-tax",
+  "launch": {
+   "name": "Chariot Indic Shift tokenizer (262K/131K, Apache 2.0)",
+   "official": "https://github.com/Chariot-AI/indic-shift",
+   "second": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages"
+  },
+  "skills": [
+   "tokenization (BPE, Unicode normalisation)",
+   "multilingual NLP (Indian languages)",
+   "LLM cost analysis",
+   "LLM serving (streaming detokenisation)"
+  ],
+  "media": "2026-12-10-indic-token-tax/media/token_tax.png",
+  "status": "shipped",
+  "posted": {}
+ },
+ {
   "id": "2026-12-09-bystander-turn-one",
   "date": "2026-12-09",
   "slug": "bystander-turn-one",
@@ -16,7 +35,10 @@
   ],
   "media": "2026-12-09-bystander-turn-one/media/turn1.png",
   "status": "shipped",
-  "posted": {},
+  "posted": {
+   "linkedinScheduled": "2026-12-10T15:00",
+   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_in-my-test-two-ai-assistants-paid-the-same-ugcPost-7536675722296233984-Crg_/"
+  },
   "notes": "first look-in only, 32 Sonnet 5.5 calls via claude -p; harness commit 29170f7 unchanged"
  },
  {

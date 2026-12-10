@@ -1,0 +1,15 @@
+[project]
+name = "indic-token-tax"
+version = "0.1.0"
+description = "Chariot's Indic Shift tokenizer vs o200k, Qwen3 and Sarvam-1 on WMT24++ Indic sentences"
+requires-python = ">=3.11"
+dependencies = [
+    "indic-shift==1.0.0",
+    "tiktoken==0.14.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==2.7.0",
+    "matplotlib==3.10.7",
+]
+
+[tool.uv]
+package = false

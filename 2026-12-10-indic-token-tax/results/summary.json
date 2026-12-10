@@ -1,0 +1,799 @@
+{
+ "langs": {
+  "hi_IN": {
+   "name": "Hindi",
+   "sentences": 960,
+   "indic_words": 39954,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 64601,
+     "tax_vs_english": 1.6,
+     "tokens_per_word": 1.617,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 183105,
+     "tax_vs_english": 4.401,
+     "tokens_per_word": 4.583,
+     "round_trip_exact": 936,
+     "fewer_than_o200k": 0.353
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 57542,
+     "tax_vs_english": 1.192,
+     "tokens_per_word": 1.44,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.123
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 51998,
+     "tax_vs_english": 1.271,
+     "tokens_per_word": 1.301,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.242
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 48381,
+     "tax_vs_english": 1.219,
+     "tokens_per_word": 1.211,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.335
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 633
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 19,
+     "extra_tokens_when_chunked": 623
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -275
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -229
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -132
+    }
+   }
+  },
+  "mr_IN": {
+   "name": "Marathi",
+   "sentences": 960,
+   "indic_words": 28974,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 74329,
+     "tax_vs_english": 1.841,
+     "tokens_per_word": 2.565,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 181554,
+     "tax_vs_english": 4.364,
+     "tokens_per_word": 6.266,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 0.409
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 54613,
+     "tax_vs_english": 1.132,
+     "tokens_per_word": 1.885,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.361
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 48646,
+     "tax_vs_english": 1.189,
+     "tokens_per_word": 1.679,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.528
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 44013,
+     "tax_vs_english": 1.109,
+     "tokens_per_word": 1.519,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.689
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 625
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 614
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -306
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -190
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -111
+    }
+   }
+  },
+  "bn_IN": {
+   "name": "Bengali",
+   "sentences": 960,
+   "indic_words": 29788,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 63374,
+     "tax_vs_english": 1.57,
+     "tokens_per_word": 2.128,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 190158,
+     "tax_vs_english": 4.571,
+     "tokens_per_word": 6.384,
+     "round_trip_exact": 257,
+     "fewer_than_o200k": 0.333
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 63431,
+     "tax_vs_english": 1.314,
+     "tokens_per_word": 2.129,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 0.999
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 47735,
+     "tax_vs_english": 1.167,
+     "tokens_per_word": 1.602,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.328
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 43157,
+     "tax_vs_english": 1.087,
+     "tokens_per_word": 1.449,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.468
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 624
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 155,
+     "extra_tokens_when_chunked": 156
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -324
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -48
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -6
+    }
+   }
+  },
+  "pa_IN": {
+   "name": "Punjabi",
+   "sentences": 960,
+   "indic_words": 38820,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 98016,
+     "tax_vs_english": 2.428,
+     "tokens_per_word": 2.525,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 283962,
+     "tax_vs_english": 6.826,
+     "tokens_per_word": 7.315,
+     "round_trip_exact": 579,
+     "fewer_than_o200k": 0.345
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 60686,
+     "tax_vs_english": 1.258,
+     "tokens_per_word": 1.563,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.615
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 52598,
+     "tax_vs_english": 1.286,
+     "tokens_per_word": 1.355,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.863
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 48553,
+     "tax_vs_english": 1.223,
+     "tokens_per_word": 1.251,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 2.019
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 607
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 122,
+     "extra_tokens_when_chunked": 144
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -330
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -42
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -38
+    }
+   }
+  },
+  "gu_IN": {
+   "name": "Gujarati",
+   "sentences": 960,
+   "indic_words": 32809,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 68983,
+     "tax_vs_english": 1.709,
+     "tokens_per_word": 2.103,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 265830,
+     "tax_vs_english": 6.39,
+     "tokens_per_word": 8.102,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 0.26
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 57262,
+     "tax_vs_english": 1.187,
+     "tokens_per_word": 1.745,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.205
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 50516,
+     "tax_vs_english": 1.235,
+     "tokens_per_word": 1.54,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.366
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 46261,
+     "tax_vs_english": 1.165,
+     "tokens_per_word": 1.41,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.491
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 628
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 621
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -329
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 823
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 788
+    }
+   }
+  },
+  "ta_IN": {
+   "name": "Tamil",
+   "sentences": 960,
+   "indic_words": 26096,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 79418,
+     "tax_vs_english": 1.967,
+     "tokens_per_word": 3.043,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 254274,
+     "tax_vs_english": 6.112,
+     "tokens_per_word": 9.744,
+     "round_trip_exact": 952,
+     "fewer_than_o200k": 0.312
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 57197,
+     "tax_vs_english": 1.185,
+     "tokens_per_word": 2.192,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.388
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 51898,
+     "tax_vs_english": 1.269,
+     "tokens_per_word": 1.989,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.53
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 45607,
+     "tax_vs_english": 1.149,
+     "tokens_per_word": 1.748,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.741
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 621
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 6,
+     "extra_tokens_when_chunked": 615
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -496
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 735
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 655
+    }
+   }
+  },
+  "te_IN": {
+   "name": "Telugu",
+   "sentences": 960,
+   "indic_words": 25566,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 77891,
+     "tax_vs_english": 1.929,
+     "tokens_per_word": 3.047,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 290368,
+     "tax_vs_english": 6.98,
+     "tokens_per_word": 11.358,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 0.268
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 61216,
+     "tax_vs_english": 1.269,
+     "tokens_per_word": 2.394,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.272
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 53101,
+     "tax_vs_english": 1.298,
+     "tokens_per_word": 2.077,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.467
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 46664,
+     "tax_vs_english": 1.175,
+     "tokens_per_word": 1.825,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.669
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 622
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 602
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -327
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 824
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 773
+    }
+   }
+  },
+  "kn_IN": {
+   "name": "Kannada",
+   "sentences": 960,
+   "indic_words": 23778,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 73920,
+     "tax_vs_english": 1.831,
+     "tokens_per_word": 3.109,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 271444,
+     "tax_vs_english": 6.525,
+     "tokens_per_word": 11.416,
+     "round_trip_exact": 959,
+     "fewer_than_o200k": 0.272
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 55047,
+     "tax_vs_english": 1.141,
+     "tokens_per_word": 2.315,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.343
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 49458,
+     "tax_vs_english": 1.209,
+     "tokens_per_word": 2.08,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.495
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 43727,
+     "tax_vs_english": 1.101,
+     "tokens_per_word": 1.839,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.69
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 621
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 1,
+     "extra_tokens_when_chunked": 617
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -387
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 813
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 796
+    }
+   }
+  },
+  "ml_IN": {
+   "name": "Malayalam",
+   "sentences": 960,
+   "indic_words": 22502,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 75453,
+     "tax_vs_english": 1.869,
+     "tokens_per_word": 3.353,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 288362,
+     "tax_vs_english": 6.932,
+     "tokens_per_word": 12.815,
+     "round_trip_exact": 956,
+     "fewer_than_o200k": 0.262
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 62656,
+     "tax_vs_english": 1.298,
+     "tokens_per_word": 2.784,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.204
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 54536,
+     "tax_vs_english": 1.333,
+     "tokens_per_word": 2.424,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.384
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 47833,
+     "tax_vs_english": 1.205,
+     "tokens_per_word": 2.126,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.577
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 620
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 4,
+     "extra_tokens_when_chunked": 614
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -375
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 838
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 801
+    }
+   }
+  },
+  "ur_PK": {
+   "name": "Urdu",
+   "sentences": 960,
+   "indic_words": 41851,
+   "tokenizers": {
+    "o200k": {
+     "english_tokens": 40372,
+     "indic_tokens": 64122,
+     "tax_vs_english": 1.588,
+     "tokens_per_word": 1.532,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.0
+    },
+    "qwen3": {
+     "english_tokens": 41601,
+     "indic_tokens": 129598,
+     "tax_vs_english": 3.115,
+     "tokens_per_word": 3.097,
+     "round_trip_exact": 855,
+     "fewer_than_o200k": 0.495
+    },
+    "sarvam1": {
+     "english_tokens": 48257,
+     "indic_tokens": 331630,
+     "tax_vs_english": 6.872,
+     "tokens_per_word": 7.924,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 0.193
+    },
+    "indic-shift-131k": {
+     "english_tokens": 40909,
+     "indic_tokens": 53728,
+     "tax_vs_english": 1.313,
+     "tokens_per_word": 1.284,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.193
+    },
+    "indic-shift-262k": {
+     "english_tokens": 39703,
+     "indic_tokens": 49621,
+     "tax_vs_english": 1.25,
+     "tokens_per_word": 1.186,
+     "round_trip_exact": 960,
+     "fewer_than_o200k": 1.292
+    }
+   },
+   "documents": {
+    "o200k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 0,
+     "extra_tokens_when_chunked": 598
+    },
+    "qwen3": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 25,
+     "extra_tokens_when_chunked": 110
+    },
+    "sarvam1": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": 604
+    },
+    "indic-shift-131k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -199
+    },
+    "indic-shift-262k": {
+     "docs": 170,
+     "decode_wrong_when_chunked": 59,
+     "extra_tokens_when_chunked": -143
+    }
+   }
+  }
+ },
+ "english": {
+  "sentences": 960,
+  "words": 32262,
+  "tokenizers": {
+   "o200k": {
+    "tokens": 40372,
+    "exact": 960,
+    "tokens_per_word": 1.251
+   },
+   "qwen3": {
+    "tokens": 41601,
+    "exact": 960,
+    "tokens_per_word": 1.289
+   },
+   "sarvam1": {
+    "tokens": 48257,
+    "exact": 960,
+    "tokens_per_word": 1.496
+   },
+   "indic-shift-131k": {
+    "tokens": 40909,
+    "exact": 960,
+    "tokens_per_word": 1.268
+   },
+   "indic-shift-262k": {
+    "tokens": 39703,
+    "exact": 960,
+    "tokens_per_word": 1.231
+   }
+  }
+ },
+ "traps": {
+  "o200k": {
+   "sentences": 9600,
+   "per_token_ok": 6489
+  },
+  "qwen3": {
+   "sentences": 9600,
+   "per_token_ok": 856
+  },
+  "sarvam1": {
+   "sentences": 9600,
+   "per_token_ok": 104
+  },
+  "indic-shift-131k": {
+   "sentences": 9600,
+   "per_token_ok": 47,
+   "stream_ok": 9600
+  },
+  "indic-shift-262k": {
+   "sentences": 9600,
+   "per_token_ok": 48,
+   "stream_ok": 9600
+  }
+ }
+}
