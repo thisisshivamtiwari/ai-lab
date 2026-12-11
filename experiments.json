@@ -58,7 +58,9 @@
   ],
   "media": "2026-12-08-cohere-transcribe-nano-numbers/media/written.png",
   "status": "shipped",
-  "posted": {},
+  "posted": {
+   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_i-care-more-about-how-a-speech-to-text-tool-share-7537065750830911488-Gvo-/"
+  },
   "notes": "same 216 clips and scorer as 2026-11-19-asr-number-writing; both modes identical on number clips; 9-clip filler side check"
  },
  {
