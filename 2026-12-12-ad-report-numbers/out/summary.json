@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "VisionPsy2-490M": {
+   "images": 24,
+   "json_ok": 24,
+   "fields": 144,
+   "right": 144,
+   "strict_format": 0,
+   "wrong_plausible": 0,
+   "rev_absent": 12,
+   "rev_absent_left_empty": 12,
+   "rev_absent_invented": 0,
+   "rev_absent_json_null": 0,
+   "rev_shown": 12,
+   "rev_shown_right": 12,
+   "date_right": 24,
+   "by_condition": {
+    "chat": {
+     "fields": 72,
+     "right": 72
+    },
+    "clean": {
+     "fields": 72,
+     "right": 72
+    }
+   },
+   "median_seconds": 3.32
+  },
+  "VisionPsy2-850M": {
+   "images": 24,
+   "json_ok": 24,
+   "fields": 144,
+   "right": 133,
+   "strict_format": 32,
+   "wrong_plausible": 3,
+   "rev_absent": 12,
+   "rev_absent_left_empty": 9,
+   "rev_absent_invented": 3,
+   "rev_absent_json_null": 9,
+   "rev_shown": 12,
+   "rev_shown_right": 12,
+   "date_right": 19,
+   "by_condition": {
+    "chat": {
+     "fields": 72,
+     "right": 66
+    },
+    "clean": {
+     "fields": 72,
+     "right": 67
+    }
+   },
+   "median_seconds": 5.38
+  }
+ },
+ "misses": [
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-01-chat.png",
+   "field": "total_spend",
+   "true": 1918.42,
+   "got": 3771
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-01-chat.png",
+   "field": "revenue (not shown)",
+   "true": null,
+   "got": 1918.42
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-01-clean.png",
+   "field": "week_start",
+   "true": "2026-11-02",
+   "got": "2026-01-02"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-02-chat.png",
+   "field": "total_spend",
+   "true": 2011.05,
+   "got": 3773.0
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-04-clean.png",
+   "field": "week_start",
+   "true": "2026-11-02",
+   "got": "2026-01-02"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-05-chat.png",
+   "field": "revenue (not shown)",
+   "true": null,
+   "got": "2008.46"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-06-clean.png",
+   "field": "week_start",
+   "true": "2026-11-02",
+   "got": "2026-01-02"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-07-clean.png",
+   "field": "week_start",
+   "true": "2026-11-02",
+   "got": "2026-01-02"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-08-chat.png",
+   "field": "total_spend",
+   "true": 2629.1,
+   "got": "4507"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-09-chat.png",
+   "field": "revenue (not shown)",
+   "true": null,
+   "got": "2083.10"
+  },
+  {
+   "model": "VisionPsy2-850M",
+   "image": "report-10-clean.png",
+   "field": "week_start",
+   "true": "2026-11-09",
+   "got": "2026-09-09"
+  }
+ ],
+ "cross_checks": {
+  "VisionPsy2-490M": {
+   "wrong_reports": 0,
+   "wrong_reports_flagged": 0,
+   "right_reports_flagged": 0
+  },
+  "VisionPsy2-850M": {
+   "wrong_reports": 5,
+   "wrong_reports_flagged": 5,
+   "right_reports_flagged": 0
+  }
+ }
+}

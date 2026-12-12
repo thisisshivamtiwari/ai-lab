@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-12-ad-report-numbers",
+  "date": "2026-12-12",
+  "slug": "ad-report-numbers",
+  "launch": {
+   "name": "Tether QVAC VisionPsy2 (850M and 490M on-device vision-language models, Apache 2.0)",
+   "official": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "second": "https://letsdatascience.com/news/tether-ai-research-releases-visionpsy2-sub-1b-on-device-visi-0f4f96b5"
+  },
+  "skills": [
+   "vision-language models",
+   "document and screenshot extraction to structured JSON",
+   "marketing reporting data quality",
+   "LLM output validation (arithmetic cross-checks)"
+  ],
+  "media": "2026-12-12-ad-report-numbers/media/ad-report-numbers.png",
+  "status": "shipped",
+  "posted": {}
+ },
+ {
   "id": "2026-12-10-indic-token-tax",
   "date": "2026-12-10",
   "slug": "indic-token-tax",
