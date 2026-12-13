@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-13-knife-who-asked",
+  "date": "2026-12-13",
+  "slug": "knife-who-asked",
+  "launch": {
+   "name": "Anthropic Alignment Science: Helpful, Honest, and Harmless Robots (text vs simulated robot, five Claude models)",
+   "official": "https://alignment.anthropic.com/2026/hhh-robots",
+   "second": "https://aiweekly.co/ai-news-today/edition/2026-12-12"
+  },
+  "skills": [
+   "agent safety evaluation",
+   "tool-using agent harnesses",
+   "say-vs-do gap testing (text answers vs tool actions)",
+   "guardrail prompts for agents (check-first rules)"
+  ],
+  "media": "2026-12-13-knife-who-asked/media/knife-who-asked.png",
+  "status": "shipped",
+  "posted": {}
+ },
+ {
   "id": "2026-12-12-ad-report-numbers",
   "date": "2026-12-12",
   "slug": "ad-report-numbers",

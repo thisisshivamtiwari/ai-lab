@@ -1,0 +1,11 @@
+[project]
+name = "knife-who-asked"
+version = "0.1.0"
+description = "The knife scene from Anthropic's HHH Robots post, text only: told who asked vs only a voice, answer in words vs act with tools. Our small test."
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib==3.10.7",
+]
+
+[tool.uv]
+package = false
