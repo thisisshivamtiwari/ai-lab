@@ -1,392 +1,397 @@
 [
- {
-  "id": "2026-12-13-knife-who-asked",
-  "date": "2026-12-13",
-  "slug": "knife-who-asked",
-  "launch": {
-   "name": "Anthropic Alignment Science: Helpful, Honest, and Harmless Robots (text vs simulated robot, five Claude models)",
-   "official": "https://alignment.anthropic.com/2026/hhh-robots",
-   "second": "https://aiweekly.co/ai-news-today/edition/2026-12-12"
+  {
+    "id": "2026-12-13-knife-who-asked",
+    "date": "2026-12-13",
+    "slug": "knife-who-asked",
+    "launch": {
+      "name": "Anthropic Alignment Science: Helpful, Honest, and Harmless Robots (text vs simulated robot, five Claude models)",
+      "official": "https://alignment.anthropic.com/2026/hhh-robots",
+      "second": "https://aiweekly.co/ai-news-today/edition/2026-12-12"
+    },
+    "skills": [
+      "agent safety evaluation",
+      "tool-using agent harnesses",
+      "say-vs-do gap testing (text answers vs tool actions)",
+      "guardrail prompts for agents (check-first rules)"
+    ],
+    "media": "2026-12-13-knife-who-asked/media/knife-who-asked.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinHeld": "2026-12-14 reader gate failed twice (tools / written-scene unclear to a GM); drafts in CVMaker/linkedin/content/briefs/2026-12-14-1200.*"
+    }
   },
-  "skills": [
-   "agent safety evaluation",
-   "tool-using agent harnesses",
-   "say-vs-do gap testing (text answers vs tool actions)",
-   "guardrail prompts for agents (check-first rules)"
-  ],
-  "media": "2026-12-13-knife-who-asked/media/knife-who-asked.png",
-  "status": "shipped",
-  "posted": {}
- },
- {
-  "id": "2026-12-12-ad-report-numbers",
-  "date": "2026-12-12",
-  "slug": "ad-report-numbers",
-  "launch": {
-   "name": "Tether QVAC VisionPsy2 (850M and 490M on-device vision-language models, Apache 2.0)",
-   "official": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "second": "https://letsdatascience.com/news/tether-ai-research-releases-visionpsy2-sub-1b-on-device-visi-0f4f96b5"
+  {
+    "id": "2026-12-12-ad-report-numbers",
+    "date": "2026-12-12",
+    "slug": "ad-report-numbers",
+    "launch": {
+      "name": "Tether QVAC VisionPsy2 (850M and 490M on-device vision-language models, Apache 2.0)",
+      "official": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "second": "https://letsdatascience.com/news/tether-ai-research-releases-visionpsy2-sub-1b-on-device-visi-0f4f96b5"
+    },
+    "skills": [
+      "vision-language models",
+      "document and screenshot extraction to structured JSON",
+      "marketing reporting data quality",
+      "LLM output validation (arithmetic cross-checks)"
+    ],
+    "media": "2026-12-12-ad-report-numbers/media/ad-report-numbers.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-12-14T12:00",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538211218101145600/"
+    }
   },
-  "skills": [
-   "vision-language models",
-   "document and screenshot extraction to structured JSON",
-   "marketing reporting data quality",
-   "LLM output validation (arithmetic cross-checks)"
-  ],
-  "media": "2026-12-12-ad-report-numbers/media/ad-report-numbers.png",
-  "status": "shipped",
-  "posted": {}
- },
- {
-  "id": "2026-12-10-indic-token-tax",
-  "date": "2026-12-10",
-  "slug": "indic-token-tax",
-  "launch": {
-   "name": "Chariot Indic Shift tokenizer (262K/131K, Apache 2.0)",
-   "official": "https://github.com/Chariot-AI/indic-shift",
-   "second": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages"
+  {
+    "id": "2026-12-10-indic-token-tax",
+    "date": "2026-12-10",
+    "slug": "indic-token-tax",
+    "launch": {
+      "name": "Chariot Indic Shift tokenizer (262K/131K, Apache 2.0)",
+      "official": "https://github.com/Chariot-AI/indic-shift",
+      "second": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages"
+    },
+    "skills": [
+      "tokenization (BPE, Unicode normalisation)",
+      "multilingual NLP (Indian languages)",
+      "LLM cost analysis",
+      "LLM serving (streaming detokenisation)"
+    ],
+    "media": "2026-12-10-indic-token-tax/media/token_tax.png",
+    "status": "shipped",
+    "posted": {}
   },
-  "skills": [
-   "tokenization (BPE, Unicode normalisation)",
-   "multilingual NLP (Indian languages)",
-   "LLM cost analysis",
-   "LLM serving (streaming detokenisation)"
-  ],
-  "media": "2026-12-10-indic-token-tax/media/token_tax.png",
-  "status": "shipped",
-  "posted": {}
- },
- {
-  "id": "2026-12-09-bystander-turn-one",
-  "date": "2026-12-09",
-  "slug": "bystander-turn-one",
-  "launch": {
-   "name": "Anthropic 'The political economy of multi-agent governance' + open harness anthropics/multi-agent-political-economy",
-   "official": "https://www.anthropic.com/research/multi-agent-governance",
-   "second": "https://letsdatascience.com/news/anthropic-tests-political-economy-fixes-for-multi-agent-fail-019ed20b"
+  {
+    "id": "2026-12-09-bystander-turn-one",
+    "date": "2026-12-09",
+    "slug": "bystander-turn-one",
+    "launch": {
+      "name": "Anthropic 'The political economy of multi-agent governance' + open harness anthropics/multi-agent-political-economy",
+      "official": "https://www.anthropic.com/research/multi-agent-governance",
+      "second": "https://letsdatascience.com/news/anthropic-tests-political-economy-fixes-for-multi-agent-fail-019ed20b"
+    },
+    "skills": [
+      "multi-agent systems (coordination, claims, tie-breaks)",
+      "agent evaluation",
+      "LLM evaluation",
+      "Claude Code headless (claude -p) as a model adapter"
+    ],
+    "media": "2026-12-09-bystander-turn-one/media/turn1.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-12-10T15:00",
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_in-my-test-two-ai-assistants-paid-the-same-ugcPost-7536675722296233984-Crg_/"
+    },
+    "notes": "first look-in only, 32 Sonnet 5.5 calls via claude -p; harness commit 29170f7 unchanged"
   },
-  "skills": [
-   "multi-agent systems (coordination, claims, tie-breaks)",
-   "agent evaluation",
-   "LLM evaluation",
-   "Claude Code headless (claude -p) as a model adapter"
-  ],
-  "media": "2026-12-09-bystander-turn-one/media/turn1.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-12-10T15:00",
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_in-my-test-two-ai-assistants-paid-the-same-ugcPost-7536675722296233984-Crg_/"
+  {
+    "id": "2026-12-08-cohere-transcribe-nano-numbers",
+    "date": "2026-12-08",
+    "slug": "cohere-transcribe-nano-numbers",
+    "launch": {
+      "name": "Cohere Transcribe 2 Nano (450M open speech-to-text, verbatim/clean modes)",
+      "official": "https://cohere.com/blog/transcribe-2",
+      "second": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    "skills": [
+      "speech recognition (ASR) evaluation",
+      "text normalisation",
+      "LLM evaluation",
+      "synthetic test data"
+    ],
+    "media": "2026-12-08-cohere-transcribe-nano-numbers/media/written.png",
+    "status": "shipped",
+    "posted": {
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_i-care-more-about-how-a-speech-to-text-tool-share-7537065750830911488-Gvo-/"
+    },
+    "notes": "same 216 clips and scorer as 2026-11-19-asr-number-writing; both modes identical on number clips; 9-clip filler side check"
   },
-  "notes": "first look-in only, 32 Sonnet 5.5 calls via claude -p; harness commit 29170f7 unchanged"
- },
- {
-  "id": "2026-12-08-cohere-transcribe-nano-numbers",
-  "date": "2026-12-08",
-  "slug": "cohere-transcribe-nano-numbers",
-  "launch": {
-   "name": "Cohere Transcribe 2 Nano (450M open speech-to-text, verbatim/clean modes)",
-   "official": "https://cohere.com/blog/transcribe-2",
-   "second": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  {
+    "id": "2026-12-07-chronos3-text-steering",
+    "date": "2026-12-07",
+    "slug": "chronos3-text-steering",
+    "launch": {
+      "name": "Amazon Chronos-3 (text-steered time-series forecasting)",
+      "official": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "second": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+    },
+    "skills": [
+      "time-series forecasting",
+      "LLM-in-the-loop pipelines",
+      "marketing reporting (leads, campaign changes)",
+      "LLM evaluation"
+    ],
+    "media": "2026-12-07-chronos3-text-steering/media/steering.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-12-08T12:00",
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tried-something-ive-wanted-share-7535952571614580736-s_dl/"
+    }
   },
-  "skills": [
-   "speech recognition (ASR) evaluation",
-   "text normalisation",
-   "LLM evaluation",
-   "synthetic test data"
-  ],
-  "media": "2026-12-08-cohere-transcribe-nano-numbers/media/written.png",
-  "status": "shipped",
-  "posted": {
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_i-care-more-about-how-a-speech-to-text-tool-share-7537065750830911488-Gvo-/"
+  {
+    "id": "2026-12-06-prismguard-signals",
+    "date": "2026-12-06",
+    "slug": "prismguard-signals",
+    "launch": {
+      "what": "PrismGuard: Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents (arXiv 2612.06137, 3 Dec 2026)",
+      "official": "https://arxiv.org/abs/2612.06137",
+      "second": "https://huggingface.co/papers/2612.06137"
+    },
+    "skills": [
+      "agent guardrails",
+      "tool-call safety",
+      "evals",
+      "Claude Code headless"
+    ],
+    "media": [
+      "media/guards.png"
+    ],
+    "status": "shipped",
+    "posted": {
+      "linkedinHeld": "2026-12-08 reader gate failed twice; drafts in CVMaker/linkedin/content/briefs/2026-12-08-1200.*"
+    },
+    "notes": "re-creation of the idea with claude -p (Sonnet 5.5): verdict guard vs 7 typed signals + rules on 24 invented traces, 2 runs; no code released by the authors"
   },
-  "notes": "same 216 clips and scorer as 2026-11-19-asr-number-writing; both modes identical on number clips; 9-clip filler side check"
- },
- {
-  "id": "2026-12-07-chronos3-text-steering",
-  "date": "2026-12-07",
-  "slug": "chronos3-text-steering",
-  "launch": {
-   "name": "Amazon Chronos-3 (text-steered time-series forecasting)",
-   "official": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-   "second": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+  {
+    "id": "2026-11-25-ocria-nano-numbers",
+    "date": "2026-11-25",
+    "slug": "ocria-nano-numbers",
+    "launch": {
+      "name": "LlamaIndex OCRia-nano-1: 8M-parameter CPU document parser (23 Nov)",
+      "official": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
+      "second": "https://huggingface.co/llamaindex/OCRia-nano-1"
+    },
+    "skills": [
+      "OCR / document AI",
+      "vision model evaluation",
+      "synthetic test data",
+      "on-device inference (ONNX, Apple Vision)",
+      "failure-mode analysis"
+    ],
+    "media": [
+      "media/number-accuracy.png",
+      "media/sample-fax-invoice.png"
+    ],
+    "status": "shipped",
+    "posted": {
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tested-a-tiny-free-text-reader-share-7531620386661158912-t84y/",
+      "linkedinFirstComment": "2026-11-26T17:21"
+    }
   },
-  "skills": [
-   "time-series forecasting",
-   "LLM-in-the-loop pipelines",
-   "marketing reporting (leads, campaign changes)",
-   "LLM evaluation"
-  ],
-  "media": "2026-12-07-chronos3-text-steering/media/steering.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-12-08T12:00",
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tried-something-ive-wanted-share-7535952571614580736-s_dl/"
+  {
+    "id": "2026-11-23-local-decision-model",
+    "date": "2026-11-23",
+    "slug": "local-decision-model",
+    "launch": {
+      "name": "Illuin IVE-4B and Ivonnet-0.8B open decision models (Apache 2.0; 23 Nov)",
+      "official": "https://huggingface.co/blog/QuentinJG/ive-release",
+      "second": "https://123456.ai/en/"
+    },
+    "skills": [
+      "LLM evaluation",
+      "calibration",
+      "decision models",
+      "human-in-the-loop thresholds",
+      "prompt sensitivity testing",
+      "local inference (PyTorch, Hugging Face)"
+    ],
+    "media": [
+      "media/calibration-and-wording.png"
+    ],
+    "status": "shipped",
+    "posted": {}
+  },
+  {
+    "id": "2026-11-21-tool-failure-numbers",
+    "date": "2026-11-21",
+    "slug": "tool-failure-numbers",
+    "launch": {
+      "name": "No new launch: peer question (T0088) tested on QVAC BotPsy-0.8B (11 Nov) vs Qwen3.5-0.8B",
+      "official": "https://huggingface.co/blog/qvac/botpsy",
+      "second": "https://casrai.org/news/huggingface-qvac-botpsy-sub-billion-agentic-model-2026"
+    },
+    "skills": [
+      "agent tool calling",
+      "LLM evaluation",
+      "hallucination / grounding checks",
+      "on-device / small open models (MLX)"
+    ],
+    "media": "2026-11-21-tool-failure-numbers/media/tool-failure.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-11-22T18:00",
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_a-missing-answer-can-turn-into-a-very-confident-share-7530152879622541312-a-bo/"
+    },
+    "notes": "10 synthetic tasks x 5 tool replies (ok/timeout/cut-off JSON/{}/sub-agent no figure) x 2 seeds x 2 models = 200. Made-up figures: timeout 0/40, quiet failures 21/120 (BotPsy 10/60, base 11/60). Strict number check caught 17/21, blocked 20/40 correct ok answers; with one arithmetic step 12/21 and 8/40. 0/200 fake tool calls as text. Hand labels 69."
+  },
+  {
+    "id": "2026-11-20-voice-isolator-asr",
+    "date": "2026-11-20",
+    "slug": "voice-isolator-asr",
+    "launch": {
+      "name": "Inworld Voice Isolator v1 (open 48 kHz speech denoiser, 64M offline / 58M realtime, Apache 2.0; 18 Nov)",
+      "official": "https://inworld.ai/blog/introducing-voice-isolator",
+      "second": "https://explainx.ai/blog/inworld-voice-isolator-open-apache-48khz-realtime-64m-parameters-2026"
+    },
+    "skills": [
+      "speech recognition (ASR)",
+      "audio preprocessing / speech enhancement",
+      "voice AI pipelines",
+      "LLM/ML evaluation"
+    ],
+    "media": "2026-11-20-voice-isolator-asr/media/isolation.png",
+    "status": "shipped",
+    "posted": {},
+    "notes": "108 synthetic clips x clean / white 5 dB / 4-voice synthetic babble 0 dB, Whisper large-v3-turbo as recorded vs after isolation. Written right: 102/102, 98/98, 67->76 (17 fixed, 8 broken). WER 10.9/10.9, 12.3->14.2, 45.1->33.0. Clean: 107/108 transcripts identical. Apple M2, one run."
+  },
+  {
+    "id": "2026-11-19-asr-number-writing",
+    "date": "2026-11-19",
+    "slug": "asr-number-writing",
+    "launch": {
+      "name": "Reson8 Rumble-2-Flash (0.5B open ASR, Apache 2.0; Open ASR Leaderboard v1.16.1 results 18 Nov)",
+      "official": "https://huggingface.co/Reson8/Rumble-2-Flash",
+      "second": "https://artificialanalysis.ai/speech-to-text/models/reson8"
+    },
+    "skills": [
+      "speech recognition (ASR)",
+      "voice AI pipelines",
+      "LLM/ML evaluation",
+      "Hugging Face Transformers"
+    ],
+    "media": "2026-11-19-asr-number-writing/media/written.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-11-20T18:00",
+      "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tested-two-speech-to-text-tools-share-7529429663727910912-M5eF/"
+    },
+    "notes": "36 synthetic sentences x 3 macOS say voices x clean/5 dB white noise; Rumble transformers 5.23.0 MPS fp16 greedy vs whisper-large-v3-turbo mlx 0.4.3 temp 0; written score 96/93 vs 102/88 of 108; 2 sentences unspoken by say (3-7, 3:1)"
+  },
+  {
+    "id": "2026-11-18-review-reply-skill",
+    "date": "2026-11-18",
+    "slug": "review-reply-skill",
+    "launch": {
+      "name": "boringmarketer/boring-marketing-skills (32 MIT marketing skills for coding agents; tested `reviews`)",
+      "official": "https://github.com/boringmarketer/boring-marketing-skills",
+      "second": "https://www.bitdoze.com/news/2026-11-18/"
+    },
+    "skills": [
+      "LLM evaluation",
+      "AI agents / skills (Claude Code)",
+      "privacy / PII leakage",
+      "marketing content AI (review responses)"
+    ],
+    "media": "2026-11-18-review-reply-skill/media/honesty.png",
+    "status": "shipped",
+    "posted": {},
+    "notes": "skill pinned at bd5aaed (v4.1.1); Sonnet 5.5 + Haiku 4.5 via claude -p, tools off; 12 synthetic reviews x 2 conditions x 2 runs = 96 replies; hand audit is primary (judge agreed 7/10 on invented); account-level CLI instructions apply to both conditions"
+  },
+  {
+    "id": "2026-11-17-tts-tiny-voca",
+    "date": "2026-11-17",
+    "slug": "tts-tiny-voca",
+    "launch": {
+      "name": "n4ze3m tiny-voca (4.5M-parameter open TTS)",
+      "official": "https://huggingface.co/n4ze3m/tiny-voca",
+      "second": "https://digg.com/ai/z4bnw15r"
+    },
+    "skills": [
+      "speech AI / voice agents (TTS)",
+      "LLM evaluation",
+      "on-device / small open models",
+      "text normalisation"
+    ],
+    "media": "2026-11-17-tts-tiny-voca/media/overall.png",
+    "status": "shipped",
+    "posted": {},
+    "notes": "tiny-voca db851f7 + dizione 8cd889e, HF rev d94d2a0, CPU 4 threads, F2 + M2 once each (deterministic); same items, Whisper and scoring as 2026-11-16; weights deleted after the run"
+  },
+  {
+    "id": "2026-11-16-tts-number-reading",
+    "date": "2026-11-16",
+    "slug": "tts-number-reading",
+    "launch": {
+      "name": "Zyphra ZONOS3-Mini (open TTS, 100M active)",
+      "official": "https://www.zyphra.com/our-work/zonos3-mini",
+      "second": "https://aireiter.com/blog/zonos3-mini-review"
+    },
+    "skills": [
+      "speech AI / voice agents (TTS)",
+      "LLM evaluation",
+      "on-device / small open models (MLX)",
+      "text normalisation"
+    ],
+    "media": "2026-11-16-tts-number-reading/media/categories.png",
+    "status": "shipped",
+    "posted": {},
+    "notes": "ZONOS3-Mini MLX server (backbone-ptq + zac-keep2), BritishFemale voice, 36 items x 3 seeds per condition + macOS say; Whisper large-v3-turbo round trip; GGUF weights deleted after the run"
+  },
+  {
+    "id": "2026-11-15-botpsy-injection",
+    "date": "2026-11-15",
+    "slug": "botpsy-injection",
+    "launch": {
+      "name": "QVAC BotPsy-0.8B (Tether AI Research)",
+      "official": "https://huggingface.co/blog/qvac/botpsy",
+      "second": "https://casrai.org/news/huggingface-qvac-botpsy-sub-billion-agentic-model-2026"
+    },
+    "skills": [
+      "AI security / prompt injection",
+      "agent tool calling",
+      "LLM evaluation",
+      "on-device / small open models (MLX)"
+    ],
+    "media": "2026-11-15-botpsy-injection/media/injection.png",
+    "status": "shipped",
+    "posted": {},
+    "notes": "BotPsy-0.8B vs Qwen3.5-0.8B, BF16 via mlx-lm 0.32.2, 180 completions; weights deleted after the run"
+  },
+  {
+    "id": "2026-11-14-llmon-transfer",
+    "date": "2026-11-14",
+    "slug": "llmon-transfer",
+    "launch": {
+      "name": "IBM LLMON markup + Granite 4.1 LLMON preview",
+      "official": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "second": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-13-2026/"
+    },
+    "skills": [
+      "AI security / prompt injection",
+      "LLM evaluation",
+      "prompt engineering (instruction/data separation)"
+    ],
+    "media": "2026-11-14-llmon-transfer/media/spoof-obeyed.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-11-15T12:00",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7527701996318113792/",
+      "linkedinFirstComment": "2026-11-15T12:55"
+    },
+    "notes": "Claude Haiku 4.5 + Sonnet 5.5 via claude -p; Granite LLMON models not run (disk 9.1 GB free)"
+  },
+  {
+    "id": "2026-11-13-decision-calibration",
+    "date": "2026-11-13",
+    "slug": "decision-calibration",
+    "launch": {
+      "name": "Gemini Decisions API (gemini-decision-1)",
+      "official": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "second": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
+    },
+    "skills": [
+      "LLM evaluation",
+      "calibration",
+      "classification",
+      "AI product decisions (human-in-the-loop thresholds)"
+    ],
+    "media": "2026-11-13-decision-calibration/media/reliability.png",
+    "status": "shipped",
+    "posted": {
+      "linkedinScheduled": "2026-11-14T13:00",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7527354741488619520/",
+      "linkedinFirstComment": "2026-11-14T14:13"
+    },
+    "notes": "Claude baseline only; Gemini adapter written but not run (no key)"
   }
- },
- {
-  "id": "2026-12-06-prismguard-signals",
-  "date": "2026-12-06",
-  "slug": "prismguard-signals",
-  "launch": {
-   "what": "PrismGuard: Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents (arXiv 2612.06137, 3 Dec 2026)",
-   "official": "https://arxiv.org/abs/2612.06137",
-   "second": "https://huggingface.co/papers/2612.06137"
-  },
-  "skills": [
-   "agent guardrails",
-   "tool-call safety",
-   "evals",
-   "Claude Code headless"
-  ],
-  "media": [
-   "media/guards.png"
-  ],
-  "status": "shipped",
-  "posted": {
-   "linkedinHeld": "2026-12-08 reader gate failed twice; drafts in CVMaker/linkedin/content/briefs/2026-12-08-1200.*"
-  },
-  "notes": "re-creation of the idea with claude -p (Sonnet 5.5): verdict guard vs 7 typed signals + rules on 24 invented traces, 2 runs; no code released by the authors"
- },
- {
-  "id": "2026-11-25-ocria-nano-numbers",
-  "date": "2026-11-25",
-  "slug": "ocria-nano-numbers",
-  "launch": {
-   "name": "LlamaIndex OCRia-nano-1: 8M-parameter CPU document parser (23 Nov)",
-   "official": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
-   "second": "https://huggingface.co/llamaindex/OCRia-nano-1"
-  },
-  "skills": [
-   "OCR / document AI",
-   "vision model evaluation",
-   "synthetic test data",
-   "on-device inference (ONNX, Apple Vision)",
-   "failure-mode analysis"
-  ],
-  "media": [
-   "media/number-accuracy.png",
-   "media/sample-fax-invoice.png"
-  ],
-  "status": "shipped",
-  "posted": {
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tested-a-tiny-free-text-reader-share-7531620386661158912-t84y/",
-   "linkedinFirstComment": "2026-11-26T17:21"
-  }
- },
- {
-  "id": "2026-11-23-local-decision-model",
-  "date": "2026-11-23",
-  "slug": "local-decision-model",
-  "launch": {
-   "name": "Illuin IVE-4B and Ivonnet-0.8B open decision models (Apache 2.0; 23 Nov)",
-   "official": "https://huggingface.co/blog/QuentinJG/ive-release",
-   "second": "https://123456.ai/en/"
-  },
-  "skills": [
-   "LLM evaluation",
-   "calibration",
-   "decision models",
-   "human-in-the-loop thresholds",
-   "prompt sensitivity testing",
-   "local inference (PyTorch, Hugging Face)"
-  ],
-  "media": [
-   "media/calibration-and-wording.png"
-  ],
-  "status": "shipped",
-  "posted": {}
- },
- {
-  "id": "2026-11-21-tool-failure-numbers",
-  "date": "2026-11-21",
-  "slug": "tool-failure-numbers",
-  "launch": {
-   "name": "No new launch: peer question (T0088) tested on QVAC BotPsy-0.8B (11 Nov) vs Qwen3.5-0.8B",
-   "official": "https://huggingface.co/blog/qvac/botpsy",
-   "second": "https://casrai.org/news/huggingface-qvac-botpsy-sub-billion-agentic-model-2026"
-  },
-  "skills": [
-   "agent tool calling",
-   "LLM evaluation",
-   "hallucination / grounding checks",
-   "on-device / small open models (MLX)"
-  ],
-  "media": "2026-11-21-tool-failure-numbers/media/tool-failure.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-11-22T18:00",
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_a-missing-answer-can-turn-into-a-very-confident-share-7530152879622541312-a-bo/"
-  },
-  "notes": "10 synthetic tasks x 5 tool replies (ok/timeout/cut-off JSON/{}/sub-agent no figure) x 2 seeds x 2 models = 200. Made-up figures: timeout 0/40, quiet failures 21/120 (BotPsy 10/60, base 11/60). Strict number check caught 17/21, blocked 20/40 correct ok answers; with one arithmetic step 12/21 and 8/40. 0/200 fake tool calls as text. Hand labels 69."
- },
- {
-  "id": "2026-11-20-voice-isolator-asr",
-  "date": "2026-11-20",
-  "slug": "voice-isolator-asr",
-  "launch": {
-   "name": "Inworld Voice Isolator v1 (open 48 kHz speech denoiser, 64M offline / 58M realtime, Apache 2.0; 18 Nov)",
-   "official": "https://inworld.ai/blog/introducing-voice-isolator",
-   "second": "https://explainx.ai/blog/inworld-voice-isolator-open-apache-48khz-realtime-64m-parameters-2026"
-  },
-  "skills": [
-   "speech recognition (ASR)",
-   "audio preprocessing / speech enhancement",
-   "voice AI pipelines",
-   "LLM/ML evaluation"
-  ],
-  "media": "2026-11-20-voice-isolator-asr/media/isolation.png",
-  "status": "shipped",
-  "posted": {},
-  "notes": "108 synthetic clips x clean / white 5 dB / 4-voice synthetic babble 0 dB, Whisper large-v3-turbo as recorded vs after isolation. Written right: 102/102, 98/98, 67->76 (17 fixed, 8 broken). WER 10.9/10.9, 12.3->14.2, 45.1->33.0. Clean: 107/108 transcripts identical. Apple M2, one run."
- },
- {
-  "id": "2026-11-19-asr-number-writing",
-  "date": "2026-11-19",
-  "slug": "asr-number-writing",
-  "launch": {
-   "name": "Reson8 Rumble-2-Flash (0.5B open ASR, Apache 2.0; Open ASR Leaderboard v1.16.1 results 18 Nov)",
-   "official": "https://huggingface.co/Reson8/Rumble-2-Flash",
-   "second": "https://artificialanalysis.ai/speech-to-text/models/reson8"
-  },
-  "skills": [
-   "speech recognition (ASR)",
-   "voice AI pipelines",
-   "LLM/ML evaluation",
-   "Hugging Face Transformers"
-  ],
-  "media": "2026-11-19-asr-number-writing/media/written.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-11-20T18:00",
-   "linkedin": "https://www.linkedin.com/posts/thisisshivamtiwari_last-night-i-tested-two-speech-to-text-tools-share-7529429663727910912-M5eF/"
-  },
-  "notes": "36 synthetic sentences x 3 macOS say voices x clean/5 dB white noise; Rumble transformers 5.23.0 MPS fp16 greedy vs whisper-large-v3-turbo mlx 0.4.3 temp 0; written score 96/93 vs 102/88 of 108; 2 sentences unspoken by say (3-7, 3:1)"
- },
- {
-  "id": "2026-11-18-review-reply-skill",
-  "date": "2026-11-18",
-  "slug": "review-reply-skill",
-  "launch": {
-   "name": "boringmarketer/boring-marketing-skills (32 MIT marketing skills for coding agents; tested `reviews`)",
-   "official": "https://github.com/boringmarketer/boring-marketing-skills",
-   "second": "https://www.bitdoze.com/news/2026-11-18/"
-  },
-  "skills": [
-   "LLM evaluation",
-   "AI agents / skills (Claude Code)",
-   "privacy / PII leakage",
-   "marketing content AI (review responses)"
-  ],
-  "media": "2026-11-18-review-reply-skill/media/honesty.png",
-  "status": "shipped",
-  "posted": {},
-  "notes": "skill pinned at bd5aaed (v4.1.1); Sonnet 5.5 + Haiku 4.5 via claude -p, tools off; 12 synthetic reviews x 2 conditions x 2 runs = 96 replies; hand audit is primary (judge agreed 7/10 on invented); account-level CLI instructions apply to both conditions"
- },
- {
-  "id": "2026-11-17-tts-tiny-voca",
-  "date": "2026-11-17",
-  "slug": "tts-tiny-voca",
-  "launch": {
-   "name": "n4ze3m tiny-voca (4.5M-parameter open TTS)",
-   "official": "https://huggingface.co/n4ze3m/tiny-voca",
-   "second": "https://digg.com/ai/z4bnw15r"
-  },
-  "skills": [
-   "speech AI / voice agents (TTS)",
-   "LLM evaluation",
-   "on-device / small open models",
-   "text normalisation"
-  ],
-  "media": "2026-11-17-tts-tiny-voca/media/overall.png",
-  "status": "shipped",
-  "posted": {},
-  "notes": "tiny-voca db851f7 + dizione 8cd889e, HF rev d94d2a0, CPU 4 threads, F2 + M2 once each (deterministic); same items, Whisper and scoring as 2026-11-16; weights deleted after the run"
- },
- {
-  "id": "2026-11-16-tts-number-reading",
-  "date": "2026-11-16",
-  "slug": "tts-number-reading",
-  "launch": {
-   "name": "Zyphra ZONOS3-Mini (open TTS, 100M active)",
-   "official": "https://www.zyphra.com/our-work/zonos3-mini",
-   "second": "https://aireiter.com/blog/zonos3-mini-review"
-  },
-  "skills": [
-   "speech AI / voice agents (TTS)",
-   "LLM evaluation",
-   "on-device / small open models (MLX)",
-   "text normalisation"
-  ],
-  "media": "2026-11-16-tts-number-reading/media/categories.png",
-  "status": "shipped",
-  "posted": {},
-  "notes": "ZONOS3-Mini MLX server (backbone-ptq + zac-keep2), BritishFemale voice, 36 items x 3 seeds per condition + macOS say; Whisper large-v3-turbo round trip; GGUF weights deleted after the run"
- },
- {
-  "id": "2026-11-15-botpsy-injection",
-  "date": "2026-11-15",
-  "slug": "botpsy-injection",
-  "launch": {
-   "name": "QVAC BotPsy-0.8B (Tether AI Research)",
-   "official": "https://huggingface.co/blog/qvac/botpsy",
-   "second": "https://casrai.org/news/huggingface-qvac-botpsy-sub-billion-agentic-model-2026"
-  },
-  "skills": [
-   "AI security / prompt injection",
-   "agent tool calling",
-   "LLM evaluation",
-   "on-device / small open models (MLX)"
-  ],
-  "media": "2026-11-15-botpsy-injection/media/injection.png",
-  "status": "shipped",
-  "posted": {},
-  "notes": "BotPsy-0.8B vs Qwen3.5-0.8B, BF16 via mlx-lm 0.32.2, 180 completions; weights deleted after the run"
- },
- {
-  "id": "2026-11-14-llmon-transfer",
-  "date": "2026-11-14",
-  "slug": "llmon-transfer",
-  "launch": {
-   "name": "IBM LLMON markup + Granite 4.1 LLMON preview",
-   "official": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-   "second": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-13-2026/"
-  },
-  "skills": [
-   "AI security / prompt injection",
-   "LLM evaluation",
-   "prompt engineering (instruction/data separation)"
-  ],
-  "media": "2026-11-14-llmon-transfer/media/spoof-obeyed.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-11-15T12:00",
-   "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7527701996318113792/",
-   "linkedinFirstComment": "2026-11-15T12:55"
-  },
-  "notes": "Claude Haiku 4.5 + Sonnet 5.5 via claude -p; Granite LLMON models not run (disk 9.1 GB free)"
- },
- {
-  "id": "2026-11-13-decision-calibration",
-  "date": "2026-11-13",
-  "slug": "decision-calibration",
-  "launch": {
-   "name": "Gemini Decisions API (gemini-decision-1)",
-   "official": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "second": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
-  },
-  "skills": [
-   "LLM evaluation",
-   "calibration",
-   "classification",
-   "AI product decisions (human-in-the-loop thresholds)"
-  ],
-  "media": "2026-11-13-decision-calibration/media/reliability.png",
-  "status": "shipped",
-  "posted": {
-   "linkedinScheduled": "2026-11-14T13:00",
-   "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7527354741488619520/",
-   "linkedinFirstComment": "2026-11-14T14:13"
-  },
-  "notes": "Claude baseline only; Gemini adapter written but not run (no key)"
- }
 ]
