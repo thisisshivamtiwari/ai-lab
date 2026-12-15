@@ -1,0 +1,15 @@
+[project]
+name = "drone-or-bird"
+version = "0.1.0"
+description = "What does an ordinary object detector (RF-DETR Nano, COCO classes) call a small drone, and a bird? Our small test on public CC0 clips."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "rfdetr==1.13.2",
+    "mcos-decoder==0.1.0",
+    "opencv-python-headless",
+    "matplotlib",
+    "pillow",
+]
+
+[tool.uv]
+package = false

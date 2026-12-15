@@ -1,0 +1,242 @@
+{
+ "frames": 970,
+ "clips": 97,
+ "cuts": {
+  "default 0.5": {
+   "called": {
+    "drone": {
+     "airplane": 156,
+     "missed": 93,
+     "bird": 1
+    },
+    "bird": {
+     "missed": 204,
+     "bird": 19,
+     "airplane": 7
+    },
+    "airplane": {
+     "airplane": 133,
+     "missed": 117
+    },
+    "helicopter": {
+     "missed": 127,
+     "airplane": 103,
+     "bird": 7,
+     "other": 3
+    }
+   },
+   "found_by_size": {
+    "drone": {
+     "16-31 px": [
+      62,
+      138
+     ],
+     "32-63 px": [
+      90,
+      101
+     ],
+     "64+ px": [
+      5,
+      5
+     ],
+     "<16 px": [
+      0,
+      6
+     ]
+    },
+    "bird": {
+     "16-31 px": [
+      10,
+      185
+     ],
+     "32-63 px": [
+      16,
+      45
+     ]
+    },
+    "airplane": {
+     "16-31 px": [
+      33,
+      109
+     ],
+     "32-63 px": [
+      65,
+      106
+     ],
+     "64+ px": [
+      35,
+      35
+     ]
+    },
+    "helicopter": {
+     "16-31 px": [
+      9,
+      68
+     ],
+     "32-63 px": [
+      35,
+      47
+     ],
+     "64+ px": [
+      69,
+      125
+     ]
+    }
+   },
+   "clips_found_in_any_frame": {
+    "drone": [
+     21,
+     25
+    ],
+    "bird": [
+     8,
+     23
+    ],
+    "airplane": [
+     15,
+     25
+    ],
+    "helicopter": [
+     20,
+     24
+    ]
+   },
+   "frames_with_boxes_elsewhere_unchecked": {
+    "drone": 2,
+    "bird": 51,
+    "airplane": 6,
+    "helicopter": 10
+   }
+  },
+  "lower 0.2": {
+   "called": {
+    "drone": {
+     "airplane": 207,
+     "other": 2,
+     "missed": 27,
+     "bird": 14
+    },
+    "bird": {
+     "airplane": 44,
+     "missed": 92,
+     "bird": 92,
+     "kite": 2
+    },
+    "airplane": {
+     "airplane": 184,
+     "missed": 57,
+     "bird": 8,
+     "kite": 1
+    },
+    "helicopter": {
+     "airplane": 154,
+     "bird": 29,
+     "other": 8,
+     "missed": 49
+    }
+   },
+   "found_by_size": {
+    "drone": {
+     "16-31 px": [
+      115,
+      138
+     ],
+     "32-63 px": [
+      101,
+      101
+     ],
+     "64+ px": [
+      5,
+      5
+     ],
+     "<16 px": [
+      2,
+      6
+     ]
+    },
+    "bird": {
+     "16-31 px": [
+      114,
+      185
+     ],
+     "32-63 px": [
+      24,
+      45
+     ]
+    },
+    "airplane": {
+     "16-31 px": [
+      75,
+      109
+     ],
+     "32-63 px": [
+      83,
+      106
+     ],
+     "64+ px": [
+      35,
+      35
+     ]
+    },
+    "helicopter": {
+     "16-31 px": [
+      42,
+      68
+     ],
+     "32-63 px": [
+      43,
+      47
+     ],
+     "64+ px": [
+      106,
+      125
+     ]
+    }
+   },
+   "clips_found_in_any_frame": {
+    "drone": [
+     25,
+     25
+    ],
+    "bird": [
+     22,
+     23
+    ],
+    "airplane": [
+     24,
+     25
+    ],
+    "helicopter": [
+     22,
+     24
+    ]
+   },
+   "frames_with_boxes_elsewhere_unchecked": {
+    "drone": 92,
+    "bird": 114,
+    "airplane": 40,
+    "helicopter": 36
+   }
+  }
+ },
+ "added_by_lower_cut": {
+  "drone": 66,
+  "bird": 112,
+  "airplane": 60,
+  "helicopter": 78
+ },
+ "frames_by_size": {
+  "bird 16-31 px": 185,
+  "drone 16-31 px": 138,
+  "helicopter 64+ px": 125,
+  "airplane 16-31 px": 109,
+  "airplane 32-63 px": 106,
+  "drone 32-63 px": 101,
+  "helicopter 16-31 px": 68,
+  "helicopter 32-63 px": 47,
+  "bird 32-63 px": 45,
+  "airplane 64+ px": 35,
+  "drone <16 px": 6,
+  "drone 64+ px": 5
+ }
+}
