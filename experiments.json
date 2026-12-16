@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-12-16-robot-success-judge",
+  "date": "2026-12-16",
+  "slug": "robot-success-judge",
+  "launch": {
+   "name": "FailBench (arXiv 2609.03611) judge findings, tested on public ArmnetBench v0.1 SO-101 rollouts (arXiv 2611.03168, Apache 2.0); team request T0207 (physical AI test 2)",
+   "official": "https://arxiv.org/abs/2611.03168",
+   "second": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer"
+  },
+  "skills": [
+   "vision-language model evaluation",
+   "robot task-success detection",
+   "on-device inference with MLX",
+   "evaluation design (label leakage, prompt-order controls)",
+   "physical AI (robot learning data)"
+  ],
+  "media": "2026-12-16-robot-success-judge/media/robot-success-judge.png",
+  "status": "shipped",
+  "posted": {}
+ },
+ {
   "id": "2026-12-15-drone-or-bird",
   "date": "2026-12-15",
   "slug": "drone-or-bird",

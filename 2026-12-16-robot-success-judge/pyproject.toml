@@ -1,0 +1,12 @@
+[project]
+name = "robot-success-judge"
+version = "0.1.0"
+description = "Can a small local vision model tell whether a robot arm succeeded, from the start and end frame?"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "mlx-vlm==0.8.5",
+  "pandas==2.3.3",
+  "pyarrow>=21",
+  "pillow==12.0.0",
+  "matplotlib==3.10.7",
+]

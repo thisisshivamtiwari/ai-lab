@@ -1,0 +1,466 @@
+{
+ "Qwen3.5-2B-8bit_crop": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 49,
+  "said_success_on_failures_ci95": [
+   0.927,
+   1.0
+  ],
+  "said_success_on_successes": 49,
+  "unclear": 0,
+  "balanced_accuracy": 0.5,
+  "median_sec": 1.68,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   }
+  }
+ },
+ "Qwen3.5-2B-8bit_crop_swapped": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 48,
+  "said_success_on_failures_ci95": [
+   0.893,
+   0.996
+  ],
+  "said_success_on_successes": 47,
+  "unclear": 0,
+  "balanced_accuracy": 0.49,
+  "median_sec": 2.1,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 6,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   }
+  }
+ },
+ "Qwen3.5-2B-8bit_full": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 49,
+  "said_success_on_failures_ci95": [
+   0.927,
+   1.0
+  ],
+  "said_success_on_successes": 49,
+  "unclear": 0,
+  "balanced_accuracy": 0.5,
+  "median_sec": 1.82,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   }
+  }
+ },
+ "Qwen3.5-2B-8bit_full_swapped": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 48,
+  "said_success_on_failures_ci95": [
+   0.893,
+   0.996
+  ],
+  "said_success_on_successes": 49,
+  "unclear": 0,
+  "balanced_accuracy": 0.51,
+  "median_sec": 2.02,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 6,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 7,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   }
+  }
+ },
+ "claude-haiku-5-5_crop": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 0,
+  "said_success_on_failures_ci95": [
+   0.0,
+   0.073
+  ],
+  "said_success_on_successes": 24,
+  "unclear": 0,
+  "balanced_accuracy": 0.745,
+  "median_sec": 3.97,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 2,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 2,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 5,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 0,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 2,
+    "successes": 7
+   }
+  }
+ },
+ "claude-haiku-5-5_crop_swapped": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 1,
+  "said_success_on_failures_ci95": [
+   0.004,
+   0.107
+  ],
+  "said_success_on_successes": 22,
+  "unclear": 0,
+  "balanced_accuracy": 0.714,
+  "median_sec": 1.86,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 1,
+    "fails": 7,
+    "success_called_success": 1,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 1,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 4,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 0,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 3,
+    "successes": 7
+   }
+  }
+ },
+ "claude-haiku-5-5_full": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 2,
+  "said_success_on_failures_ci95": [
+   0.011,
+   0.137
+  ],
+  "said_success_on_successes": 25,
+  "unclear": 0,
+  "balanced_accuracy": 0.735,
+  "median_sec": 3.73,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 2,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 1,
+    "fails": 7,
+    "success_called_success": 1,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 4,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 1,
+    "fails": 7,
+    "success_called_success": 0,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 5,
+    "successes": 7
+   }
+  }
+ },
+ "claude-haiku-5-5_full_swapped": {
+  "episodes": 98,
+  "failures": 49,
+  "successes": 49,
+  "said_success_on_failures": 3,
+  "said_success_on_failures_ci95": [
+   0.021,
+   0.165
+  ],
+  "said_success_on_successes": 21,
+  "unclear": 0,
+  "balanced_accuracy": 0.684,
+  "median_sec": 3.35,
+  "per_task": {
+   "block_stack": {
+    "fail_called_success": 1,
+    "fails": 7,
+    "success_called_success": 6,
+    "successes": 7
+   },
+   "cable_unclip": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 1,
+    "successes": 7
+   },
+   "eye_drops_to_basket": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 1,
+    "successes": 7
+   },
+   "eye_drops_to_shelf": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 7,
+    "successes": 7
+   },
+   "ring_insert": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 4,
+    "successes": 7
+   },
+   "tool_insert": {
+    "fail_called_success": 2,
+    "fails": 7,
+    "success_called_success": 0,
+    "successes": 7
+   },
+   "tool_removal": {
+    "fail_called_success": 0,
+    "fails": 7,
+    "success_called_success": 2,
+    "successes": 7
+   }
+  }
+ }
+}
