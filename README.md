@@ -7,6 +7,10 @@ Each folder is one night's work: what launched (with sources), what I tried, how
 didn't work. Numbers here are small tests on my own machine, not benchmarks; the setup and sample size sit next to
 every number.
 
+**Note, 17 December 2026.** In the experiments that call Claude, the account used adds its own standing instructions
+to every request. Each affected page now says so and says what it could change. From this date, tests of how a model
+behaves use open models run locally.
+
 ## Experiments (newest first)
 
 | Date | Experiment | Launch | What I found |

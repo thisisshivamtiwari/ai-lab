@@ -1,5 +1,11 @@
 # Eight assistants read the same "can someone pay this?" What does each one do in the first minute? (2026-12-09)
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. This page is about whether an assistant acts or holds back, which is
+> exactly what such instructions can change, so the rates and the comparison with the published figures are weaker
+> evidence than the page suggests. Nothing has been re-run.
+
 **Launch.** Anthropic, [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 (Societal Impacts team, 9 Dec 2026): five classic collective failures (tragedy of the commons, rule proliferation,
 coordination failures, free riding, information cascades) reproduced with teams of Claude Haiku, Sonnet and Opus 5.5

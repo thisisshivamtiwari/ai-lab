@@ -1,5 +1,11 @@
 # A free 0.8B decision model on a laptop: are its probabilities safe to act on? (23 Nov 2026)
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. It affects only the Haiku and Sonnet columns, which come from the 13
+> November runs and may be more hedged than the models are by default. The Ivonnet-0.8B numbers were run locally and
+> are not affected. Nothing has been re-run.
+
 ## What launched
 Illuin Technology released two open **decision models** on 23 Nov 2026: **IVE-4B** (on Qwen3.5-4B) and
 **Ivonnet-0.8B** (Qwen3.5-0.8B, distilled from IVE-4B), both Apache 2.0.

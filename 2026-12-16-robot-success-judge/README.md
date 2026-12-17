@@ -1,5 +1,11 @@
 # robot-success-judge
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. It affects only the Claude Haiku rows: its habit of answering "failure" may
+> be partly that caution and not the model. The Qwen results were run locally and are not affected. Nothing has been
+> re-run.
+
 **What it builds on:**
 - [FailBench](https://metric-ai-lab.github.io/failbench) ([arXiv 2609.03611](https://arxiv.org/abs/2609.03611),
   3 Sep 2026). It asks AI models to judge whether a robot attempt succeeded: 2,197 attempts from 14 sources. The

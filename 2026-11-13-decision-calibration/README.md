@@ -1,5 +1,10 @@
 # Are yes/no probabilities from an LLM calibrated? (13 Nov 2026)
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. That may have made the stated probabilities more hedged, so read them as
+> "Claude through this account", not as the models themselves. Nothing has been re-run.
+
 ## What launched
 Google launched the **Gemini Decisions API** with a new model, `gemini-decision-1`, on 11 Nov 2026.
 

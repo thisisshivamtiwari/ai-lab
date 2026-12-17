@@ -46,4 +46,4 @@ https://github.com/thisisshivamtiwari/ai-lab/tree/main/2026-11-13-decision-calib
 - **Small, synthetic set.** 80 items, one labeller, and a 50% base rate. The middle bins hold 1 to 8 points.
 - **Not a benchmark.** It doesn't show either model is "better". It shows why you measure calibration before choosing
   a threshold.
-- **Context to keep out of the post:** no hotels, RBS, Retvens or client context.
+- **Context to keep out of the post:** no hotels, employer or client context.

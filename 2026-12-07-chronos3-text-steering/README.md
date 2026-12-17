@@ -74,6 +74,10 @@ enquiries, series means 19-57.)
 
 ## What didn't work, and limits
 
+- **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+  standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+  things. This page did not say so before. It was the same for all 27 translator calls, and the task is turning a
+  sentence into fixed fields, so a large effect is unlikely but was not tested.
 - The text path has no "can't tell" output: when the sentence has no magnitude the translator still writes one, and
   the forecaster trusts it. For a client report the sentence must carry the number (or you add it from the plan).
 - Translating is one LLM call per series per forecast. Fine for a report with a few series; the 65 KB system prompt

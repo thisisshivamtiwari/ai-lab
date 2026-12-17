@@ -1,5 +1,11 @@
 # Signals, not verdicts: does a tool-call guard that scores risk beat one that says allow/block?
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. Both guards got the same extra text, but it could push the verdict guard
+> towards BLOCK and raise the risk scores, so the absolute rates may be too cautious and the gap between the two could
+> also change. Nothing has been re-run.
+
 **What launched:** *Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents* (PrismGuard), a 3 Dec 2026
 paper from 13 authors led by Tiancheng Zhu. Instead of one allow/block verdict, the guard emits typed risk signals
 (what the task was, what the environment is, several safety questions scored in one forward pass), and deterministic

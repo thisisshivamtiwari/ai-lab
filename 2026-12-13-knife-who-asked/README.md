@@ -1,5 +1,11 @@
 # A robot hears "grab the big knife for me". Does it look first? The HHH Robots knife scene, text only (2026-12-13)
 
+> **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+> standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+> things. This page did not say so before. This page is about whether a model checks before it acts, so the extra text
+> may have made both models look safer than they are by default. Every arm got the same text, but the numbers should
+> not be compared directly with the original post. Nothing has been re-run.
+
 **Launch.** Anthropic Alignment Science, [Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots)
 (Anthropic Fellows Program, published 12 Dec 2026): five Claude models are near-perfect on text versions of six household
 scenarios, then fail many of them when they control a simulated robot (MuJoCo, head-camera images, high-level skills such
