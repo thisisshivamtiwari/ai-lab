@@ -1,5 +1,7 @@
 # Post kit: a 48 MB OCR model vs the Mac's built-in OCR, on the numbers in hotel paperwork (2026-11-25)
 
+> **Correction, 18 December 2026.** The 62 and 70 fax near-miss amounts were almost all written with the wrong currency sign ($, §, S or 8, not £; the strict £ check found 0 and 1), and the examples were really §168.94 and $399.79. They were 62 of 101 and 70 of 113 amount-shaped strings, not "about a third". See the README.
+
 **The one finding:** in our small test, LlamaIndex's new 8M-parameter OCRia-nano-1 read 99% of the prices, dates and
 references on clean, photocopied and phone-photographed hotel rate cards, folios and invoices, the same as Apple's
 on-device OCR. At fax quality (100 dpi, black and white) both engines fell to 40%, and what they lost were the

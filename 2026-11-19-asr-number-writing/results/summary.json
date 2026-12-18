@@ -39,17 +39,17 @@
     "n": 108
    },
    "noisy": {
-    "passed": 93,
+    "passed": 92,
     "n": 108
    }
   },
   "whisper-turbo": {
    "clean": {
-    "passed": 102,
+    "passed": 101,
     "n": 108
    },
    "noisy": {
-    "passed": 88,
+    "passed": 87,
     "n": 108
    }
   }
@@ -61,17 +61,17 @@
     "n": 102
    },
    "noisy": {
-    "passed": 93,
+    "passed": 92,
     "n": 102
    }
   },
   "whisper-turbo": {
    "clean": {
-    "passed": 100,
+    "passed": 99,
     "n": 102
    },
    "noisy": {
-    "passed": 88,
+    "passed": 87,
     "n": 102
    }
   }
@@ -89,7 +89,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The run took to 15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -181,7 +182,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The run took to age 15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -202,6 +204,16 @@
    "heard": "Read chapters 3, 7 first.",
    "missed_written": [
     "3-7"
+   ]
+  },
+  {
+   "condition": "whisper-turbo",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2h15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {
@@ -273,7 +285,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The runt of two h15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -381,6 +394,16 @@
    "condition": "rumble-digits-on",
    "audio": "noisy",
    "voice": "Karen",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2 h 15 meters.",
+   "missed_written": [
+    "15m"
+   ]
+  },
+  {
+   "condition": "rumble-digits-on",
+   "audio": "noisy",
+   "voice": "Karen",
    "text": "Use a ratio of 3:1.",
    "heard": "Use a ratio of 3, 1.",
    "missed_written": [
@@ -426,7 +449,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The run took two age 15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -529,6 +553,16 @@
    "heard": "Read chapter 37 first.",
    "missed_written": [
     "3-7"
+   ]
+  },
+  {
+   "condition": "whisper-turbo",
+   "audio": "noisy",
+   "voice": "Samantha",
+   "text": "Our ETA is approx. 10 min.",
+   "heard": "RETA is approximately 10 minutes.",
+   "missed_written": [
+    "ETA"
    ]
   },
   {

@@ -6,6 +6,13 @@
 > November runs and may be more hedged than the models are by default. The Ivonnet-0.8B numbers were run locally and
 > are not affected. Nothing has been re-run.
 
+> **Correction, 18 December 2026.** The header of `score_ivonnet.py` said the model was "pinned to the revision
+> below", but that revision is `main`. So the model version was not pinned: a re-run of `score_ivonnet.py` downloads
+> whatever `main` is on that day, which may be a newer model. The results on this page used commit `6a6a979`, as
+> saved in each results file. Only that short sha was recorded, not the full one, so the code was not pinned to it.
+> The header comment of `score_ivonnet.py` was corrected to say this; nothing else in the code changed. `evaluate.py`
+> still reproduces the table from the saved results without the model.
+
 ## What launched
 Illuin Technology released two open **decision models** on 23 Nov 2026: **IVE-4B** (on Qwen3.5-4B) and
 **Ivonnet-0.8B** (Qwen3.5-0.8B, distilled from IVE-4B), both Apache 2.0.

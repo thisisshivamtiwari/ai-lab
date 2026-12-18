@@ -38,8 +38,14 @@ def rate(rows, key):
 
 def main():
     items = {i["no"]: i for i in load_items()}
+    raw_files = sorted((RESULTS / "raw").glob("*.jsonl"))
+    if not raw_files:
+        # The raw replies are not in git (results/raw/ is ignored), so a fresh clone has none. Stop before
+        # overwriting the committed summary.json with an empty one.
+        raise SystemExit("No raw replies in results/raw/. They are not in the repo: run run.py first (needs the "
+                         "Claude Code CLI). The committed results are results/scored-*.jsonl and results/summary.json.")
     summary = {}
-    for path in sorted((RESULTS / "raw").glob("*.jsonl")):
+    for path in raw_files:
         alias = path.stem
         scored = [score(r, items[r["no"]]) for r in map(json.loads, path.read_text().splitlines())]
         scored.sort(key=lambda r: (r["no"], FORMATS.index(r["format"])))

@@ -1,5 +1,17 @@
 # Does Cohere's new 450M speech-to-text write £45, 07:45 and QX7-42B right? And does its "clean" mode change the numbers? (2026-12-08)
 
+> **Correction, 18 December 2026.** The scorer copied from 19 Nov removed spaces before matching, so "15m" matched "15
+> meters": Nano's "2H 15 meters" (Daniel clean and noisy, Karen noisy, both modes) was counted as right. `evaluate.py`
+> now matches whole tokens (it still accepts "2.4 gigabyte", which the old rule let through via "2.4 gig"), and the
+> Rumble and Whisper rows are read from the re-scored 19 Nov summary (see the correction there). Only the scoring was
+> re-run, from the saved `results/transcripts.jsonl`; the model was not run again. Corrected counts, n=102, clean /
+> noise: Nano verbatim and clean 96 / 92 (was 97 / 94); Rumble 96 / 92 (was 96 / 93); Whisper 99 / 87 (was 100 / 88).
+> All 36 sentences, n=108: Nano 99 / 93 (was 100 / 95); Rumble 96 / 92 (was 96 / 93); Whisper 101 / 87 (was 102 / 88).
+> Nano is now level with Rumble in both conditions, not ahead in noise; it is 3 behind Whisper on clean speech and 5
+> ahead in noise. The reading "level, within a handful of sentences" holds. `results/summary.json` and
+> `media/written.png` are regenerated; the table and point 1 below, and `post-kit.md`, still show the old numbers, and
+> `uv run evaluate.py` now gives the corrected ones.
+
 **Launch.** Cohere [Transcribe 2 and Transcribe 2 Nano](https://cohere.com/blog/transcribe-2) (7 Dec 2026): open
 speech-recognition models, 2B and 450M parameters, Apache 2.0, 14 languages, word timestamps, and a new
 `transcript_mode`: `verbatim` (the default, keeps "uh" and repeated words) or `clean` (drops them, for dictation).

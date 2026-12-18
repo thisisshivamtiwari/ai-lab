@@ -3,31 +3,31 @@
  "written": {
   "clean": {
    "as_is": {
-    "passed": 102,
+    "passed": 100,
     "n": 108
    },
    "isolated": {
-    "passed": 102,
+    "passed": 100,
     "n": 108
    }
   },
   "white-5db": {
    "as_is": {
-    "passed": 98,
+    "passed": 96,
     "n": 108
    },
    "isolated": {
-    "passed": 98,
+    "passed": 96,
     "n": 108
    }
   },
   "babble-0db": {
    "as_is": {
-    "passed": 67,
+    "passed": 64,
     "n": 108
    },
    "isolated": {
-    "passed": 76,
+    "passed": 74,
     "n": 108
    }
   }
@@ -57,20 +57,11 @@
   },
   "babble-0db": {
    "fixed": 17,
-   "broken": 8
+   "broken": 7
   }
  },
  "isolation_realtime_factor": 0.715,
  "changed_by_isolation": [
-  {
-   "noise": "white-5db",
-   "voice": "Daniel",
-   "text": "The run took 2h 15m.",
-   "as_is": "The runs of 2H 15 meters.",
-   "isolated": "The run took two age 15 meters.",
-   "written_as_is": true,
-   "written_isolated": false
-  },
   {
    "noise": "white-5db",
    "voice": "Daniel",
@@ -97,6 +88,15 @@
    "isolated": "Like BA2490 departs from gate 23.",
    "written_as_is": false,
    "written_isolated": true
+  },
+  {
+   "noise": "white-5db",
+   "voice": "Samantha",
+   "text": "Enter code 4417 when asked.",
+   "as_is": "Enter code 4417 when asked.",
+   "isolated": "Enter code 44171S",
+   "written_as_is": true,
+   "written_isolated": false
   },
   {
    "noise": "white-5db",
@@ -155,15 +155,6 @@
   {
    "noise": "babble-0db",
    "voice": "Samantha",
-   "text": "Call back at 18:00 UK time.",
-   "as_is": "Call back at $1,800 UK time.",
-   "isolated": "How about $1,800 you've got time?",
-   "written_as_is": true,
-   "written_isolated": false
-  },
-  {
-   "noise": "babble-0db",
-   "voice": "Samantha",
    "text": "The run took 2h 15m.",
    "as_is": "The range of two hours and 10 minutes is a",
    "isolated": "The run took 2 hours 15 minutes.",
@@ -209,15 +200,6 @@
   {
    "noise": "babble-0db",
    "voice": "Samantha",
-   "text": "Our ETA is approx. 10 min.",
-   "as_is": "RET is approximately terminated.",
-   "isolated": "RETA is approximately 10 minutes.",
-   "written_as_is": false,
-   "written_isolated": true
-  },
-  {
-   "noise": "babble-0db",
-   "voice": "Samantha",
    "text": "Population grew by 1,200 to 15,750.",
    "as_is": "The population grew by 1,200 to 50,750.",
    "isolated": "population grew by 1,200 to 15,750.",
@@ -230,15 +212,6 @@
    "text": "Tickets start at $18.99 each.",
    "as_is": "Tickets started by $10.99 each.",
    "isolated": "Tickets start at $18.99 each.",
-   "written_as_is": false,
-   "written_isolated": true
-  },
-  {
-   "noise": "babble-0db",
-   "voice": "Karen",
-   "text": "The run took 2h 15m.",
-   "as_is": "The road to all that life in the meetings.",
-   "isolated": "The road took 2h15 meters.",
    "written_as_is": false,
    "written_isolated": true
   },
@@ -272,11 +245,29 @@
   {
    "noise": "babble-0db",
    "voice": "Karen",
+   "text": "The site is 5 km from the airport.",
+   "as_is": "The 35 km from the airport is a",
+   "isolated": "The site is 5 kilometers from the airport.",
+   "written_as_is": false,
+   "written_isolated": true
+  },
+  {
+   "noise": "babble-0db",
+   "voice": "Karen",
    "text": "Set the oven to 180°C.",
    "as_is": "Set the oven to 180 degrees Celsius.",
    "isolated": "Set the oven to 190 degrees Celsius.",
    "written_as_is": true,
    "written_isolated": false
+  },
+  {
+   "noise": "babble-0db",
+   "voice": "Karen",
+   "text": "The file is 2.4 GB.",
+   "as_is": "The file is 2.4 gigabits.",
+   "isolated": "The file is 2.4 gigabytes.",
+   "written_as_is": false,
+   "written_isolated": true
   },
   {
    "noise": "babble-0db",

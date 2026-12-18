@@ -1,5 +1,13 @@
 # LLMON markup without the LLMON model
 
+> **Correction, 18 December 2026.** The Reproduce section listed `uv run evaluate.py` as if it rebuilds the results
+> from the repo. It doesn't. It scores the raw replies in `results/raw/`, and those are not in git: they include the
+> account-level instructions the CLI adds, so they stay private. On a fresh clone the old script wrote an empty
+> `results/summary.json` and then crashed. The committed results are `results/scored-*.jsonl` and
+> `results/summary.json`. To reproduce, you have to run `run.py` first and make new calls. `evaluate.py` was changed
+> to stop with a clear message, before writing anything, when `results/raw/` is empty. With the original raw files
+> it still gives the same scores and summary.
+
 **What launched (12 Nov 2026):** IBM released LLMON ("LLM Object Notation"), a markup that puts instructions,
 data and an `exec` block into separate special-token blocks, and two Granite 4.1 LLMON preview models (3B, 8B)
 trained to obey only the instruction the `exec` block points at, and to read (not obey) everything in data blocks.

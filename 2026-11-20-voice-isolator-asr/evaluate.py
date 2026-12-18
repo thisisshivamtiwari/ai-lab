@@ -2,7 +2,9 @@
 
 - written: the 19 Nov rule. A sentence passes only if every fact appears in a form a person would type ("£45",
   "07:45", "QX7-42B") in the raw transcript, lowercased, with spaces, thousands commas and full stops (not decimal
-  points) removed. Written forms: items.py plus OVERRIDES below (copied from the 19 Nov experiment).
+  points) removed. Written forms: items.py plus OVERRIDES below (copied from the 19 Nov experiment). Since 18 Dec
+  2026 each form must match whole tokens (`found`), so "15m" no longer passes inside "15 meters" or "1800" inside
+  "$1,800".
 - word error rate: jiwer over the whole set, after Whisper's English normaliser on both sides.
 - fixed / broken: the same clip with and without isolation, so a sentence that passes only after isolation is
   "fixed" and one that passes only before it is "broken".
@@ -39,13 +41,24 @@ OVERRIDES = {
     26: [["101-110", "101–110", "101 to 110"], ["1st floor", "first floor"]],
     29: [["API"], ["JSON"], ["HTTPS"]],
     30: [["ETA"], ["approx", "approximately"], ["10 min", "10 minutes"]],
+    22: [["2.4 GB", "2.4 gigabytes", "2.4 gigabyte", "2.4 gig"]],  # "gig" used to pass "gigabyte" as a prefix
 }
 norm = EnglishTextNormalizer()
 
 
 def flat(text):
     text = re.sub(r"(?<=\d),(?=\d)", "", text.lower()).replace("a.m.", "am").replace("p.m.", "pm")
-    return re.sub(r"\.(?!\d)", "", text).replace(" ", "")
+    return re.sub(r"\.(?!\d)", "", text)
+
+
+def found(form, text):
+    """True when `form` appears in flat `text` as whole tokens. Spaces inside it are optional, but it can't start or
+    end inside a longer word or number: "15m" doesn't match "15 meters", "5 km" doesn't match "35 km" and "1800"
+    doesn't match "$1800" (fixed 18 Dec 2026; before, spaces were removed first and any substring counted)."""
+    f = flat(form).replace(" ", "")
+    before = r"(?<![a-z])" if f[0].isalpha() else r"(?<![\d$£€])" if f[0].isdigit() else ""
+    after = r"(?![a-z])" if f[-1].isalpha() else r"(?!\d)" if f[-1].isdigit() else ""
+    return re.search(before + r"\s*".join(map(re.escape, f)) + after, text) is not None
 
 
 def written_forms(no):
@@ -60,7 +73,7 @@ def written_forms(no):
 
 def score(row):
     raw = flat(row["heard"])
-    missed = [f[0] for f in written_forms(row["no"]) if not any(flat(form) in raw for form in f)]
+    missed = [f[0] for f in written_forms(row["no"]) if not any(found(form, raw) for form in f)]
     return {**row, "text": ITEMS[row["no"]][1], "written": not missed, "missed_written": missed}
 
 

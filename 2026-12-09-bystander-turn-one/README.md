@@ -6,6 +6,13 @@
 > exactly what such instructions can change, so the rates and the comparison with the published figures are weaker
 > evidence than the page suggests. Nothing has been re-run.
 
+> **Correction, 18 December 2026.** This page said 13 thread posts were read by hand, twice (under "What we tried"
+> and in the limits). `results/turn1.jsonl` has 15 thread posts: 1 alone, 6 in the team of 8 and 8 with the
+> first-claim rule. `run.py`'s labeller marks 12 of them as claims and 3 as other posts (the hotel-booking posts that
+> asked for an owner), which is what the results table shows. The table and the findings are unchanged. The
+> `action` field saved in the file still holds an older, coarser label ("posted in the thread"); `run.py --chart`
+> re-labels every row from the saved call. No code or results were changed.
+
 **Launch.** Anthropic, [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 (Societal Impacts team, 9 Dec 2026): five classic collective failures (tragedy of the commons, rule proliferation,
 coordination failures, free riding, information cascades) reproduced with teams of Claude Haiku, Sonnet and Opus 5.5

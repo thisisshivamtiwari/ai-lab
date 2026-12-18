@@ -1,5 +1,11 @@
 # Does a marketing skill make an agent's hotel review replies more honest? (2026-11-18)
 
+> **Correction, 18 December 2026.** This page said "I read all 96 replies" and called the published numbers hand
+> labels. The run log of 18 Nov shows the replies were read and labelled by the AI agent (Claude, via Claude Code)
+> that ran the experiment, not by Shivam or another person. So "hand labels" here means labels that agent wrote into
+> [audit.py](audit.py) after reading each reply, and "one person's reading" means that one agent's reading. The
+> counts are unchanged. No code was changed.
+
 ## What launched
 
 [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills): 32 free, MIT

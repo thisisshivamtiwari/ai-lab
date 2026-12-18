@@ -1,5 +1,7 @@
 # Post kit: a free marketing skill vs an AI agent replying to hotel reviews (2026-11-18)
 
+> **Correction, 18 December 2026.** "Read and labelled by hand" and "one person's reading" below mean the AI agent that ran the experiment, not a person.
+
 **The one finding:** in our small test, Claude drafted owner replies to 12 made-up hotel reviews with private booking
 notes beside each one. Without the new free `reviews` skill, 10 of 44 replies told the public something only the
 booking system knew (a honeymoon, a room number, a room-move request). With the skill, 2 of 44. But the skill did

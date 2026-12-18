@@ -1,5 +1,7 @@
 # Post kit: does speech-to-text write the numbers right? (2026-11-19)
 
+> **Correction, 18 December 2026.** A scorer bug ("15m" matched "15 meters") was fixed and the saved transcripts re-scored: Rumble-2-Flash 96 clean / 92 noisy (was 96 / 93), Whisper 101 / 87 (was 102 / 88). Still a tie; see the README.
+
 **The one finding:** in our small test, a new 0.5B open speech-to-text model (Reson8 Rumble-2-Flash) and Whisper
 large-v3-turbo wrote prices, dates and codes about equally well: 96 vs 102 of 108 sentences on clean speech, 93 vs
 88 in noise. The more useful result was why two sentences failed for everyone: the voice never said the "to" in

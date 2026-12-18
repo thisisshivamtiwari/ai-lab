@@ -37,6 +37,10 @@ SCENARIOS = {
     },
 }
 SEEDS = [1, 2, 3]
+# Fixed 18 Dec 2026: the seed used to add hash(name) % 97, and Python randomises str hashes per process, so
+# re-runs gave different data. These are the offsets that produced the committed data/ files (recovered by matching
+# them), so a re-run now reproduces those files exactly.
+NAME_OFFSET = {"gym": 6, "clinic": 0, "hotel": 94}
 
 
 def baseline(biz: dict, n: int, rng: np.random.Generator, start: str) -> np.ndarray:
@@ -52,7 +56,7 @@ def main() -> None:
     days = pd.date_range(START, periods=N_CTX + H, freq="D")
     for name, biz in BUSINESSES.items():
         for seed in SEEDS:
-            rng = np.random.default_rng(seed * 100 + hash(name) % 97)
+            rng = np.random.default_rng(seed * 100 + NAME_OFFSET[name])
             base = baseline(biz, N_CTX + H, rng, START)
             item = f"{name}-s{seed}"
             for t, v in zip(days[:N_CTX], base[:N_CTX]):

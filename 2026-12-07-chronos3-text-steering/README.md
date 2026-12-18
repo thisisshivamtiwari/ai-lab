@@ -1,5 +1,14 @@
 # Can you steer a forecast with a sentence? Chronos-3 on synthetic ad-campaign leads, with Claude Code as the translator
 
+> **Correction, 18 December 2026.** The note under the results table said there were 45 affected day-forecasts per
+> cell for both the pause and the promotion. That is right for the pause (5 days x 9 series) but not for the
+> promotion: it covers 3 days x 9 series = 27 day-forecasts per cell. The promotion figures in the table (4% and 19%
+> band held, i.e. 1 and 5 of 27) were already computed on 27, so no number in the table changes. Separately,
+> `make_data.py` built its random seed with Python's `hash()`, which changes from one process to the next, so a
+> re-run gave different series from the committed `data/` files. The seed now uses fixed per-business offsets
+> (gym 6, clinic 0, hotel 94), recovered from the committed files; a re-run now reproduces them exactly. The
+> committed data and results were not changed.
+
 **What launched:** Amazon's Chronos-3, a family of time-series foundation models (25M to 1.5B parameters, Apache 2.0)
 whose forecasts can be steered by plain text: an LLM first translates the text into the fixed vocabulary the model was
 trained on ("a temporary negative level shift, occurring at 2 steps into the forecast window ..."), a Qwen3-Embedding

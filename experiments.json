@@ -36,7 +36,10 @@
   ],
   "media": "2026-12-15-drone-or-bird/media/drone-or-bird.png",
   "status": "shipped",
-  "posted": {}
+  "posted": {
+   "linkedinScheduled": "2026-12-17T18:00",
+   "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7539389006137049089/"
+  }
  },
  {
   "id": "2026-12-13-knife-who-asked",

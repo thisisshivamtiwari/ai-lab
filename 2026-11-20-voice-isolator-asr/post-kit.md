@@ -1,5 +1,7 @@
 # Post kit: does cleaning noisy speech first help speech-to-text? (2026-11-20)
 
+> **Correction, 18 December 2026.** A scorer bug (a form could match inside a longer word or number, so "$1,800" passed as 18:00) was fixed and the saved transcripts re-scored: clean 100 → 100, white noise 96 → 96, crowd 64 → 74 (was 67 → 76, net +10 not +9), and 7 crowd sentences broke, not 8. See the README.
+
 **The one finding:** in our small test, putting Inworld's new open denoiser (Voice Isolator, 18 Nov) in front of
 Whisper changed nothing on clean speech (107 of 108 transcripts identical), helped in a noisy crowd (sentences with
 every number written right went from 67 to 76 of 108; word error rate 45% → 33%), and was a draw in white noise

@@ -1,5 +1,17 @@
 # Does cleaning noisy speech first help Whisper write £45, 07:45 and QX7-42B? (2026-11-20)
 
+> **Correction, 18 December 2026.** The scorer in `evaluate.py` (copied from 19 Nov) removed spaces before matching,
+> so an accepted form could match inside a longer word or number. "15m" matched "2h15 meters", "1800" matched "$1,800"
+> (a price passed as the time 18:00), "5 km" matched "35 km", "4417" matched "44171S", "ETA" matched "RETA" and "2.4
+> gig" matched "2.4 gigabits". `evaluate.py` now matches whole tokens ("2.4 gigabyte" is still accepted). Only the
+> scoring was re-run, from the saved `results/transcripts.jsonl`; no audio was cleaned or transcribed again. Corrected
+> counts, as recorded → after isolation: clean 100 → 100 (was 102 → 102); white noise 96 → 96 (was 98 → 98), still 3
+> fixed / 3 broken; babble 64 → 74 (was 67 → 76), 17 fixed / 7 broken (was 17 / 8), so a net gain of 10 sentences (was
+> 9). The three broken examples in point 3 are still broken. Word error rates are unchanged. The white-noise
+> comparison with 19 Nov becomes 96/108 here against 87/108 there. The conclusion holds. `results/summary.json` and
+> `media/isolation.png` are regenerated; the table and text below, and `post-kit.md`, still show the old numbers, and
+> `uv run evaluate.py` now gives the corrected ones.
+
 **Launch.** Inworld [Voice Isolator](https://inworld.ai/blog/introducing-voice-isolator) (18 Nov 2026): Inworld's
 first open model, a 48 kHz speech denoiser, Apache 2.0, code and weights public
 ([model card](https://huggingface.co/inworld/voice-isolator), `pip install inworld-voice-isolation`). Two

@@ -1,5 +1,13 @@
 # Can a sub-1B vision model read a weekly ad report, and leave a missing figure empty? VisionPsy2 490M vs 850M (12 Dec 2026)
 
+> **Correction, 18 December 2026.** This page said chat compression "barely mattered for reading". The totals are
+> close (the 850M got 67/72 fields right on clean images and 66/72 on chat-forwarded ones), but the kind of error
+> split by condition. All 6 of the 850M's wrong money figures were on chat-forwarded images and none on clean ones:
+> clicks copied into spend 3 times, and spend filled in as revenue on 3 reports with no revenue (the clean copies of
+> those 3 reports correctly gave null). All 5 of its wrong dates were on clean images. So for the 850M, compression
+> is where the wrong money came from. The 490M read 72/72 on both. Counted from `out/VisionPsy2-850M.jsonl` and
+> `truth.json` with the rules in `score.py`; no code or results were changed.
+
 ## What launched
 Tether AI Research (QVAC) released **VisionPsy2** on 3 Dec 2026: two small open vision-language models for phones and
 laptops. VisionPsy2-850M keeps the full Qwen3.5-0.8B architecture; VisionPsy2-490M is pruned from it (24 to 16 layers,

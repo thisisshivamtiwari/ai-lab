@@ -1,5 +1,7 @@
 # Post kit: cohere-transcribe-nano-numbers (8 Dec 2026)
 
+> **Correction, 18 December 2026.** A scorer bug ("15m" matched "15 meters") was fixed and the saved transcripts re-scored: Nano 96 clean / 92 noisy (was 97 / 94), Rumble 96 / 92 (was 96 / 93), Whisper 99 / 87 (was 100 / 88). Nano is level with Rumble, not better in noise; see the README.
+
 **The one finding:** Cohere's new 450M open speech-to-text (Transcribe 2 Nano, out 7 Dec, 912 MB, Apache 2.0) wrote
 prices, dates, times and codes the way a person would type them on 97 of 102 clean clips and 94 of 102 noisy ones,
 the same clips and scorer as my 19 Nov test. That is level with Whisper large-v3-turbo on clean speech (100) and

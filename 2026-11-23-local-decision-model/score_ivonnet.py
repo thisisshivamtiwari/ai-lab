@@ -4,7 +4,8 @@
     uv run score_ivonnet.py --device mps       # Apple GPU instead
 
 Downloads the model (1.7 GB, Apache 2.0) into weights/ on first run and imports the `decision_model`
-package that ships inside the model repo, pinned to the revision below.
+package that ships inside the model repo. Not pinned: REVISION is "main", resolved to its commit sha at run time
+and saved in each results file. The 23 Nov results used commit 6a6a979 (only this short sha was recorded).
 """
 import argparse
 import json

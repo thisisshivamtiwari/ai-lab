@@ -5,7 +5,8 @@
   drops hyphens, so "chapter 37" passes for "3-7"; that is why the chart uses the written score.
 - written: every fact must appear in a form a person would type (digits and symbols, see `written_forms`), in the
   raw transcript, lowercased, spaces, thousands commas and full stops (not decimal points) removed. Only scored for the
-  digit-writing conditions; Rumble with digits off writes words on purpose.
+  digit-writing conditions; Rumble with digits off writes words on purpose. Since 18 Dec 2026 each form must match
+  whole tokens (`found`), so "15m" no longer passes inside "15 meters".
 
 Rumble with digits off is transcribed and kept in summary.json, but left out of the chart: most of its misses are
 the normaliser not turning words like "dash" or "fifty pence" back into digits, so its score measures our scorer.
@@ -46,6 +47,7 @@ OVERRIDES = {
     26: [["101-110", "101–110", "101 to 110"], ["1st floor", "first floor"]],
     29: [["API"], ["JSON"], ["HTTPS"]],
     30: [["ETA"], ["approx", "approximately"], ["10 min", "10 minutes"]],
+    22: [["2.4 GB", "2.4 gigabytes", "2.4 gigabyte", "2.4 gig"]],  # "gig" used to pass "gigabyte" as a prefix
 }
 # Rumble with digits off writes what the voice said: "chapters three seven", "a ratio of three, one" for every voice.
 # No transcriber can put back a separator nobody spoke, so these two are also scored without them.
@@ -59,7 +61,17 @@ def squash(text):
 
 def flat(text):
     text = re.sub(r"(?<=\d),(?=\d)", "", text.lower()).replace("a.m.", "am").replace("p.m.", "pm")
-    return re.sub(r"\.(?!\d)", "", text).replace(" ", "")
+    return re.sub(r"\.(?!\d)", "", text)
+
+
+def found(form, text):
+    """True when `form` appears in flat `text` as whole tokens. Spaces inside it are optional, but it can't start or
+    end inside a longer word or number: "15m" doesn't match "15 meters", "5 km" doesn't match "35 km" and "1800"
+    doesn't match "$1800" (fixed 18 Dec 2026; before, spaces were removed first and any substring counted)."""
+    f = flat(form).replace(" ", "")
+    before = r"(?<![a-z])" if f[0].isalpha() else r"(?<![\d$£€])" if f[0].isdigit() else ""
+    after = r"(?![a-z])" if f[-1].isalpha() else r"(?!\d)" if f[-1].isdigit() else ""
+    return re.search(before + r"\s*".join(map(re.escape, f)) + after, text) is not None
 
 
 def written_forms(no):
@@ -77,7 +89,7 @@ def score(row):
     heard = squash(row["heard"])
     meaning = [f[0] for f in facts if not any(squash(form) in heard for form in f)]
     raw = flat(row["heard"])
-    written = [f[0] for f in written_forms(row["no"]) if not any(flat(form) in raw for form in f)]
+    written = [f[0] for f in written_forms(row["no"]) if not any(found(form, raw) for form in f)]
     return {**row, "category": category, "text": text, "meaning": not meaning, "written": not written,
             "missed_meaning": meaning, "missed_written": written}
 

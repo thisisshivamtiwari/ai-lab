@@ -3,21 +3,21 @@
  "written": {
   "nano-verbatim": {
    "clean": {
-    "passed": 100,
+    "passed": 99,
     "n": 108
    },
    "noisy": {
-    "passed": 95,
+    "passed": 93,
     "n": 108
    }
   },
   "nano-clean": {
    "clean": {
-    "passed": 100,
+    "passed": 99,
     "n": 108
    },
    "noisy": {
-    "passed": 95,
+    "passed": 93,
     "n": 108
    }
   },
@@ -27,17 +27,17 @@
     "n": 108
    },
    "noisy": {
-    "passed": 93,
+    "passed": 92,
     "n": 108
    }
   },
   "whisper-turbo": {
    "clean": {
-    "passed": 102,
+    "passed": 101,
     "n": 108
    },
    "noisy": {
-    "passed": 88,
+    "passed": 87,
     "n": 108
    }
   }
@@ -45,21 +45,21 @@
  "written_without_unspoken": {
   "nano-verbatim": {
    "clean": {
-    "passed": 97,
+    "passed": 96,
     "n": 102
    },
    "noisy": {
-    "passed": 94,
+    "passed": 92,
     "n": 102
    }
   },
   "nano-clean": {
    "clean": {
-    "passed": 97,
+    "passed": 96,
     "n": 102
    },
    "noisy": {
-    "passed": 94,
+    "passed": 92,
     "n": 102
    }
   },
@@ -69,17 +69,17 @@
     "n": 102
    },
    "noisy": {
-    "passed": 93,
+    "passed": 92,
     "n": 102
    }
   },
   "whisper-turbo": {
    "clean": {
-    "passed": 100,
+    "passed": 99,
     "n": 102
    },
    "noisy": {
-    "passed": 88,
+    "passed": 87,
     "n": 102
    }
   }
@@ -103,6 +103,16 @@
    "heard": "The deadline is the third of March, 2027.",
    "missed_written": [
     "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "clean",
+   "voice": "Daniel",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {
@@ -164,7 +174,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The run took two H 15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -185,6 +196,16 @@
    "heard": "The deadline is the third of March, 2027.",
    "missed_written": [
     "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {
@@ -266,6 +287,16 @@
    "heard": "Read chapter 37 first.",
    "missed_written": [
     "3-7"
+   ]
+  },
+  {
+   "condition": "nano-verbatim",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {
@@ -324,6 +355,16 @@
    "condition": "nano-clean",
    "audio": "clean",
    "voice": "Daniel",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "clean",
+   "voice": "Daniel",
    "text": "Use a ratio of 3:1.",
    "heard": "Use a ratio of three, one.",
    "missed_written": [
@@ -379,7 +420,8 @@
    "text": "The run took 2h 15m.",
    "heard": "The run took two H 15 meters.",
    "missed_written": [
-    "2h"
+    "2h",
+    "15m"
    ]
   },
   {
@@ -400,6 +442,16 @@
    "heard": "The deadline is the third of March, 2027.",
    "missed_written": [
     "3rd of March"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Daniel",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {
@@ -481,6 +533,16 @@
    "heard": "Read chapter 37 first.",
    "missed_written": [
     "3-7"
+   ]
+  },
+  {
+   "condition": "nano-clean",
+   "audio": "noisy",
+   "voice": "Karen",
+   "text": "The run took 2h 15m.",
+   "heard": "The run took 2H 15 meters.",
+   "missed_written": [
+    "15m"
    ]
   },
   {

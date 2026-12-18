@@ -1,5 +1,14 @@
 # drone-or-bird
 
+> **Correction, 18 December 2026.** This page said "Size decides it". Size matters, but so does what the object
+> is. At the default 0.5 cut, among targets 16-31 px wide the model found 62 of 138 drones (45%), 33 of 109
+> aeroplanes (30%), 9 of 68 helicopters (13%) and 10 of 185 birds (5%). Among targets 32-63 px wide it found 90 of
+> 101 drones (89%), 35 of 47 helicopters (74%), 65 of 106 aeroplanes (61%) and 16 of 45 birds (36%). Bigger is not
+> always better either: helicopters 64 px and wider were found in 69 of 125 frames (55%), fewer than at 32-63 px.
+> So at the same size, the kind of object changes the find rate a lot. Counted from `out/scores.json`
+> (`found_by_size`) and checked against `out/detections.json` with `score.py`'s rules; no code or results were
+> changed.
+
 **What launched:** Roboflow [RF-DETR v1.13.2](https://github.com/roboflow/rf-detr/releases/tag/1.13.2) (12 Dec 2026:
 Core ML export, keypoint checkpoints, verified downloads; also on [PyPI](https://pypi.org/project/rfdetr/1.13.2/)).
 RF-DETR Nano is Apache 2.0. (The Atto, Femto and Pico sizes have a different licence and are not used here.)

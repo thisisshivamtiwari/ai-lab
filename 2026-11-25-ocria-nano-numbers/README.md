@@ -1,5 +1,17 @@
 # Can a 48 MB OCR read the money on hotel paperwork? OCRia-nano-1 vs Apple Vision (25 Nov 2026)
 
+> **Correction, 18 December 2026.** Two statements below don't match the data. (1) The page says both engines lost
+> "206 of the 300 amounts" at fax quality. `truth.json` has 211 amounts per condition, so it is 206 of 211 for each
+> engine. (2) The 62 (OCRia-nano-1) and 70 (Apple Vision) near-miss amounts come from the loose matcher in `chart.py`,
+> which takes any of £ § $ S 8 € as a currency sign. On the fax pages almost none of them kept the £. OCRia's 62 were
+> written with $ (37), 8 (12), § (8) and S (5); Vision's 70 with $ (63), 8 (6) and £ (1). The quoted examples were
+> really `§168.94` and `$399.79`, not `£168.94` and `£399.79`. Most of the ones with an 8 are pieces of a longer
+> number, for example `s183.84` counted as 3.84. The strict £ matcher in `run.py` (`money_ghosts` in
+> `out/summary.json`) found 0 wrong £ amounts for OCRia and 1 for Vision on the fax pages. So "a downstream system
+> would take those as real prices" and "neither engine knows it can't read the number" overstate it: neither engine
+> flags the unreadable amounts, but the wrong currency sign gives most of them away, and a parser that expects £ would
+> see almost none of them. Nothing was re-run; these counts come from `out/results.json`.
+
 ## What launched
 LlamaIndex released **OCRia-nano-1** on 23 Nov 2026: an 8.1M-parameter document-parsing pipeline (a line detector,
 four script recognisers and a small layout/table model) distilled from its 4B OCRia-1 model. It is 48 MB of ONNX

@@ -1,5 +1,18 @@
 # Does a 0.5B speech-to-text model write £45, 07:45 and QX7-42B the way a person would? (2026-11-19)
 
+> **Correction, 18 December 2026.** The scorer in `evaluate.py` removed spaces before matching, so an accepted form
+> could match inside a longer word. "15m" matched "15 meters", so Whisper's "2h15 meters" (clean, Daniel) and Rumble's
+> "2 h 15 meters" (noisy, Karen) were counted as right. "ETA" also matched inside Whisper's "RETA is approximately 10
+> minutes" (noisy, Samantha). `evaluate.py` now matches whole tokens (spaces inside a form are still optional) and
+> accepts "2.4 gigabyte", which the old rule let through via "2.4 gig". Only the scoring was re-run, from the saved
+> `results/transcripts.jsonl`; nothing was transcribed again. Corrected counts, clean / noise: Rumble-2-Flash 96 / 92
+> (was 96 / 93); Whisper 101 / 87 (was 102 / 88). Without the 2 unspoken sentences: Rumble 96 / 92 (was 96 / 93),
+> Whisper 99 / 87 (was 100 / 88). Whisper is now 5 sentences ahead on clean speech and Rumble 5 ahead in noise, so it
+> is still a tie. `results/summary.json` and `media/written.png` are regenerated; the table and point 1 below, and
+> `post-kit.md`, still show the old numbers, and `uv run evaluate.py` now gives the corrected ones. One more mismatch,
+> not changed: point 3 lists Rumble's "1,5750" for 15,750 as an error, but the scorer removes every comma between
+> digits, so those 2 clips count as right under both the old and the new rule.
+
 **Launch.** Reson8 [Rumble-2-Flash](https://huggingface.co/Reson8/Rumble-2-Flash): an open speech-recognition model
 (0.5B parameters, Qwen3-ASR based, 45 languages, Apache 2.0, runs in Hugging Face Transformers and vLLM). Its model
 card was updated on 18 Nov 2026 with Open ASR Leaderboard v1.16.1 results (English average WER 6.60, their
